@@ -1,0 +1,151 @@
+{
+ "selected": {
+  "config": {
+   "name": "ident_k2_job_norm2",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "none",
+   "R": 0
+  },
+  "group": "b",
+  "dev": {
+   "name": "ident_k2_job_norm2",
+   "E_M1": 102,
+   "E_M1_share": 0.386364,
+   "E_M2": 4083,
+   "E_M2_share": 0.588329,
+   "E_M1+M2": 4185,
+   "E_M1+M2_share": 0.580927,
+   "stopped_unresolved": 670,
+   "stopped_resolved": 55,
+   "false_stops": 55,
+   "false_stop_rate": 0.030709,
+   "success_rate_drop_all_trajectories": 0.005512,
+   "steps_after_stop_unresolved": 15453,
+   "chars_after_stop_unresolved": 26071836,
+   "tokens_est_after_stop_unresolved": 6517959,
+   "changeplan_resolved_trajectories": 281,
+   "changeplan_resolved_rate": 0.156896,
+   "changeplan_resolved_total": 383,
+   "changeplan_unresolved_trajectories": 1535,
+   "changeplan_unresolved_total": 2443,
+   "stalls_before_stop": {
+    "res_identical": 438,
+    "res_new_failure": 0,
+    "unres_identical": 3113,
+    "unres_new_failure": 0,
+    "fs_identical": 165,
+    "fs_new_failure": 0
+   },
+   "explore_resolved_total": 857,
+   "explore_unresolved_total": 5996,
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "none",
+   "R": 0,
+   "group": "b"
+  }
+ },
+ "outcome": "ident_k2_job_norm2",
+ "frozen_primary": {
+  "name": "ident_k2_job_raw",
+  "dev": {
+   "name": "frozen:ident_k2_job_raw",
+   "E_M1": 102,
+   "E_M1_share": 0.386364,
+   "E_M2": 4075,
+   "E_M2_share": 0.587176,
+   "E_M1+M2": 4177,
+   "E_M1+M2_share": 0.579817,
+   "stopped_unresolved": 653,
+   "stopped_resolved": 52,
+   "false_stops": 52,
+   "false_stop_rate": 0.029034,
+   "success_rate_drop_all_trajectories": 0.005211,
+   "steps_after_stop_unresolved": 15247,
+   "chars_after_stop_unresolved": 25685376,
+   "tokens_est_after_stop_unresolved": 6421344,
+   "changeplan_resolved_trajectories": 268,
+   "changeplan_resolved_rate": 0.149637,
+   "changeplan_resolved_total": 363,
+   "changeplan_unresolved_trajectories": 1501,
+   "changeplan_unresolved_total": 2387,
+   "stalls_before_stop": {
+    "res_identical": 415,
+    "res_new_failure": 0,
+    "unres_identical": 3040,
+    "unres_new_failure": 0,
+    "fs_identical": 156,
+    "fs_new_failure": 0
+   },
+   "explore_resolved_total": 896,
+   "explore_unresolved_total": 6115
+  }
+ },
+ "stuck_a_dev": {
+  "name": "stuck_a",
+  "E_M1": 4,
+  "E_M1_share": 0.015152,
+  "E_M2": 1758,
+  "E_M2_share": 0.253314,
+  "E_M1+M2": 1762,
+  "E_M1+M2_share": 0.244586,
+  "stopped_unresolved": 1259,
+  "stopped_resolved": 52,
+  "false_stops": 52,
+  "false_stop_rate": 0.029034,
+  "success_rate_drop_all_trajectories": 0.005211,
+  "steps_after_stop_unresolved": 32755,
+  "chars_after_stop_unresolved": 65469858,
+  "tokens_est_after_stop_unresolved": 16367464,
+  "changeplan_resolved_trajectories": 0,
+  "changeplan_resolved_rate": 0.0,
+  "changeplan_resolved_total": 0,
+  "changeplan_unresolved_trajectories": 0,
+  "changeplan_unresolved_total": 0,
+  "stalls_before_stop": {
+   "res_identical": 0,
+   "res_new_failure": 0,
+   "unres_identical": 0,
+   "unres_new_failure": 0,
+   "fs_identical": 0,
+   "fs_new_failure": 0
+  },
+  "explore_resolved_total": 0,
+  "explore_unresolved_total": 0
+ },
+ "selection": {
+  "rule": "spec B (PUSH2-2026-12-17.md): qualify = dev false stops <= StuckDetector (a) dev false stops + floor(n_resolved/200) AND dev E(M1+M2) >= the frozen primary's dev E(M1+M2); choose the qualifying candidate with the most steps after the stop in unresolved trajectories; if none qualifies, no improved version",
+  "tie_breaks": "fewer false stops; larger E(M1+M2); fewer resolved trajectories with a notification; earlier in the declared order",
+  "allowance_false_stops": 60,
+  "stuck_a_false_stops": 52,
+  "allowance_extra_floor_n_resolved_over_200": 8,
+  "E_threshold_frozen_primary": 4177,
+  "frozen_primary_steps_after_stop_unresolved": 15247,
+  "n_candidates": 18,
+  "qualifying": [
+   "ident_k2_job_norm2"
+  ],
+  "chosen": "ident_k2_job_norm2",
+  "outcome": "ident_k2_job_norm2"
+ },
+ "controller": "research/ideas/2b/src/controller2.py: Controller2(Config2.from_dict(selected.config)); feed(step) once per step, in order",
+ "versions": {
+  "version": "improve-b2-2026-12-17",
+  "controller2_version": "controller2-2026-12-17",
+  "gate_ident_version": "ident-b1-2026-12-17",
+  "metric_version": "m1m2-2026-12-17"
+ },
+ "dev_input_sha256": "52f37caf391bca1f14377ae45633c77414e6e9a2805ecb4dd0e3dfd3ce9eab23",
+ "code_sha256_at_selection": {
+  "2b/src/controller2.py": "90fd7604091142845ca18ac3a199a84caaee81cb5f493e47d363f333cd8ec3e7",
+  "2b/src/improve.py": "a3445f6df5f8e48e79a32a8c074965d5481019728ef1b5b69ba2bb45d354911d",
+  "2/src/gate.py (frozen, read-only)": "6ef81a48c8befaba93d406fd8bbeacfd2370dd56809a7f81661554fba83960dc",
+  "2/src/parse.py (frozen, read-only)": "4c24e4d031cfa64c647fbe4baafbb26b5873eacf9192871c3ec3c76ee110da53",
+  "2/src/metric.py (frozen, read-only)": "a252a6b4cc18762d1909f7b9d820d5768ab9814d1339449fbc813a9bf4ef22fe"
+ }
+}

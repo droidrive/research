@@ -1,0 +1,572 @@
+{
+ "sets": {
+  "t2": {
+   "judgement": {
+    "ident_k2_job_raw": {
+     "E": 5360,
+     "ratio_vs_a": 2.9146,
+     "false_stops": 58,
+     "allowance": 82,
+     "within_allowance": true,
+     "reaches_2E": true,
+     "passes_part1_lines": true
+    },
+    "gate_k6_job_raw": {
+     "E": 4245,
+     "ratio_vs_a": 2.3083,
+     "false_stops": 53,
+     "allowance": 82,
+     "within_allowance": true,
+     "reaches_2E": true,
+     "passes_part1_lines": true
+    },
+    "ident_k2_job_norm2": {
+     "E": 5382,
+     "ratio_vs_a": 2.9266,
+     "false_stops": 62,
+     "allowance": 82,
+     "within_allowance": true,
+     "reaches_2E": true,
+     "passes_part1_lines": true,
+     "steps_after": 20264,
+     "steps_after_a": 48890,
+     "steps_after_at_least_a": false
+    }
+   },
+   "rows": {
+    "ident_k2_job_raw": {
+     "E_M1": 180,
+     "E_M2": 5180,
+     "E_M1+M2": 5360,
+     "false_stops": 58,
+     "stopped_unresolved": 807,
+     "stopped_resolved": 58,
+     "steps_after_stop_unresolved": 19603,
+     "tokens_est_after_stop_unresolved": 8357078,
+     "changeplan_resolved_trajectories": 209
+    },
+    "gate_k6_job_raw": {
+     "E_M1": 78,
+     "E_M2": 4167,
+     "E_M1+M2": 4245,
+     "false_stops": 53,
+     "stopped_unresolved": 789,
+     "stopped_resolved": 53,
+     "steps_after_stop_unresolved": 20315,
+     "tokens_est_after_stop_unresolved": 7205680,
+     "changeplan_resolved_trajectories": 434
+    },
+    "ident_k2_job_norm2": {
+     "E_M1": 180,
+     "E_M2": 5202,
+     "E_M1+M2": 5382,
+     "false_stops": 62,
+     "stopped_unresolved": 830,
+     "stopped_resolved": 62,
+     "steps_after_stop_unresolved": 20264,
+     "tokens_est_after_stop_unresolved": 8606644,
+     "changeplan_resolved_trajectories": 217
+    },
+    "stuck_a": {
+     "E_M1": 16,
+     "E_M2": 1823,
+     "E_M1+M2": 1839,
+     "false_stops": 73,
+     "stopped_unresolved": 1907,
+     "stopped_resolved": 73,
+     "steps_after_stop_unresolved": 48890,
+     "tokens_est_after_stop_unresolved": 25709229,
+     "changeplan_resolved_trajectories": 0
+    },
+    "stuck_a_loose": {
+     "E_M1": 39,
+     "E_M2": 1916,
+     "E_M1+M2": 1955,
+     "false_stops": 78,
+     "stopped_unresolved": 2071,
+     "stopped_resolved": 78,
+     "steps_after_stop_unresolved": 63997,
+     "tokens_est_after_stop_unresolved": 27681792,
+     "changeplan_resolved_trajectories": 0
+    },
+    "step_cap": {
+     "E_M1": 36,
+     "E_M2": 2529,
+     "E_M1+M2": 2565,
+     "false_stops": 74,
+     "stopped_unresolved": 1958,
+     "stopped_resolved": 74,
+     "steps_after_stop_unresolved": 75673,
+     "tokens_est_after_stop_unresolved": 15039604,
+     "changeplan_resolved_trajectories": 0
+    },
+    "no_control": {
+     "E_M1": 0,
+     "E_M2": 0,
+     "E_M1+M2": 0,
+     "false_stops": 0,
+     "stopped_unresolved": 0,
+     "stopped_resolved": 0,
+     "steps_after_stop_unresolved": 0,
+     "tokens_est_after_stop_unresolved": 0,
+     "changeplan_resolved_trajectories": 0
+    }
+   },
+   "n": 14073,
+   "n_resolved": 1826,
+   "n_unresolved": 12247,
+   "denominator": {
+    "M1": 403,
+    "M2": 8616,
+    "M1+M2": 9019
+   },
+   "allowance": 82,
+   "twoE": 3678,
+   "concentration": {
+    "ident_k2_job_raw": {
+     "E": {
+      "total": 5360,
+      "repos_nonzero": 241,
+      "top1_repo": "iterative__dvc",
+      "top1": 351,
+      "top5": 1062,
+      "top10": 1606
+     },
+     "stopped": {
+      "total": 807,
+      "repos_nonzero": 272,
+      "top1_repo": "iterative__dvc",
+      "top1": 38,
+      "top5": 117,
+      "top10": 168
+     },
+     "false_stops": {
+      "total": 58,
+      "repos_nonzero": 32,
+      "top1_repo": "rigetti__pyquil",
+      "top1": 5,
+      "top5": 20,
+      "top10": 32
+     }
+    },
+    "ident_k2_job_norm2": {
+     "E": {
+      "total": 5382,
+      "repos_nonzero": 241,
+      "top1_repo": "iterative__dvc",
+      "top1": 354,
+      "top5": 1067,
+      "top10": 1611
+     },
+     "stopped": {
+      "total": 830,
+      "repos_nonzero": 276,
+      "top1_repo": "iterative__dvc",
+      "top1": 40,
+      "top5": 119,
+      "top10": 171
+     },
+     "false_stops": {
+      "total": 62,
+      "repos_nonzero": 32,
+      "top1_repo": "rigetti__pyquil",
+      "top1": 5,
+      "top5": 22,
+      "top10": 36
+     }
+    },
+    "stuck_a": {
+     "E": {
+      "total": 1839,
+      "repos_nonzero": 104,
+      "top1_repo": "iterative__dvc",
+      "top1": 127,
+      "top5": 548,
+      "top10": 824
+     },
+     "stopped": {
+      "total": 1907,
+      "repos_nonzero": 322,
+      "top1_repo": "iterative__dvc",
+      "top1": 261,
+      "top5": 429,
+      "top10": 576
+     },
+     "false_stops": {
+      "total": 73,
+      "repos_nonzero": 41,
+      "top1_repo": "dlce-eva__python-nexus",
+      "top1": 7,
+      "top5": 23,
+      "top10": 36
+     }
+    }
+   }
+  },
+  "t3": {
+   "judgement": {
+    "ident_k2_job_raw": {
+     "E": 597,
+     "ratio_vs_a": 42.6429,
+     "false_stops": 292,
+     "allowance": 193,
+     "within_allowance": false,
+     "reaches_2E": true,
+     "passes_part1_lines": false
+    },
+    "gate_k6_job_raw": {
+     "E": 198,
+     "ratio_vs_a": 14.1429,
+     "false_stops": 71,
+     "allowance": 193,
+     "within_allowance": true,
+     "reaches_2E": true,
+     "passes_part1_lines": true
+    },
+    "ident_k2_job_norm2": {
+     "E": 608,
+     "ratio_vs_a": 43.4286,
+     "false_stops": 307,
+     "allowance": 193,
+     "within_allowance": false,
+     "reaches_2E": true,
+     "passes_part1_lines": false,
+     "steps_after": 13615,
+     "steps_after_a": 3648,
+     "steps_after_at_least_a": true
+    }
+   },
+   "rows": {
+    "ident_k2_job_raw": {
+     "E_M1": 228,
+     "E_M2": 369,
+     "E_M1+M2": 597,
+     "false_stops": 292,
+     "stopped_unresolved": 597,
+     "stopped_resolved": 292,
+     "steps_after_stop_unresolved": 12698,
+     "tokens_est_after_stop_unresolved": 12126000,
+     "changeplan_resolved_trajectories": 3232
+    },
+    "gate_k6_job_raw": {
+     "E_M1": 48,
+     "E_M2": 150,
+     "E_M1+M2": 198,
+     "false_stops": 71,
+     "stopped_unresolved": 193,
+     "stopped_resolved": 71,
+     "steps_after_stop_unresolved": 3224,
+     "tokens_est_after_stop_unresolved": 3101960,
+     "changeplan_resolved_trajectories": 8099
+    },
+    "ident_k2_job_norm2": {
+     "E_M1": 232,
+     "E_M2": 376,
+     "E_M1+M2": 608,
+     "false_stops": 307,
+     "stopped_unresolved": 640,
+     "stopped_resolved": 307,
+     "steps_after_stop_unresolved": 13615,
+     "tokens_est_after_stop_unresolved": 13007978,
+     "changeplan_resolved_trajectories": 3329
+    },
+    "stuck_a": {
+     "E_M1": 8,
+     "E_M2": 6,
+     "E_M1+M2": 14,
+     "false_stops": 64,
+     "stopped_unresolved": 201,
+     "stopped_resolved": 64,
+     "steps_after_stop_unresolved": 3648,
+     "tokens_est_after_stop_unresolved": 2936381,
+     "changeplan_resolved_trajectories": 0
+    },
+    "stuck_a_loose": {
+     "E_M1": 8,
+     "E_M2": 6,
+     "E_M1+M2": 14,
+     "false_stops": 70,
+     "stopped_unresolved": 202,
+     "stopped_resolved": 70,
+     "steps_after_stop_unresolved": 3662,
+     "tokens_est_after_stop_unresolved": 2952853,
+     "changeplan_resolved_trajectories": 0
+    },
+    "step_cap": {
+     "E_M1": 2288,
+     "E_M2": 2862,
+     "E_M1+M2": 5150,
+     "false_stops": 21789,
+     "stopped_unresolved": 25697,
+     "stopped_resolved": 21789,
+     "steps_after_stop_unresolved": 738511,
+     "tokens_est_after_stop_unresolved": 648182207,
+     "changeplan_resolved_trajectories": 0
+    },
+    "no_control": {
+     "E_M1": 0,
+     "E_M2": 0,
+     "E_M1+M2": 0,
+     "false_stops": 0,
+     "stopped_unresolved": 0,
+     "stopped_resolved": 0,
+     "steps_after_stop_unresolved": 0,
+     "tokens_est_after_stop_unresolved": 0,
+     "changeplan_resolved_trajectories": 0
+    }
+   },
+   "n": 53656,
+   "n_resolved": 25902,
+   "n_unresolved": 27754,
+   "denominator": {
+    "M1": 2843,
+    "M2": 4214,
+    "M1+M2": 7057
+   },
+   "allowance": 193,
+   "twoE": 28,
+   "concentration": {
+    "ident_k2_job_raw": {
+     "E": {
+      "total": 597,
+      "repos_nonzero": 131,
+      "top1_repo": "jackdewinter/pymarkdown",
+      "top1": 47,
+      "top5": 140,
+      "top10": 206
+     },
+     "stopped": {
+      "total": 597,
+      "repos_nonzero": 232,
+      "top1_repo": "tobymao/sqlglot",
+      "top1": 34,
+      "top5": 110,
+      "top10": 161
+     },
+     "false_stops": {
+      "total": 292,
+      "repos_nonzero": 153,
+      "top1_repo": "pytest-dev/pytest-asyncio",
+      "top1": 10,
+      "top5": 41,
+      "top10": 67
+     }
+    },
+    "ident_k2_job_norm2": {
+     "E": {
+      "total": 608,
+      "repos_nonzero": 134,
+      "top1_repo": "jackdewinter/pymarkdown",
+      "top1": 48,
+      "top5": 141,
+      "top10": 207
+     },
+     "stopped": {
+      "total": 640,
+      "repos_nonzero": 242,
+      "top1_repo": "tobymao/sqlglot",
+      "top1": 36,
+      "top5": 121,
+      "top10": 174
+     },
+     "false_stops": {
+      "total": 307,
+      "repos_nonzero": 162,
+      "top1_repo": "pytest-dev/pytest-asyncio",
+      "top1": 10,
+      "top5": 41,
+      "top10": 67
+     }
+    },
+    "stuck_a": {
+     "E": {
+      "total": 14,
+      "repos_nonzero": 9,
+      "top1_repo": "nickstenning/honcho",
+      "top1": 4,
+      "top5": 10,
+      "top10": 14
+     },
+     "stopped": {
+      "total": 201,
+      "repos_nonzero": 142,
+      "top1_repo": "tobymao/sqlglot",
+      "top1": 7,
+      "top5": 24,
+      "top10": 40
+     },
+     "false_stops": {
+      "total": 64,
+      "repos_nonzero": 57,
+      "top1_repo": "pytorch/ignite",
+      "top1": 3,
+      "top5": 11,
+      "top10": 17
+     }
+    }
+   },
+   "excluding_part1_dev_repos": {
+    "n": 43267,
+    "n_resolved": 20411,
+    "den": 5833,
+    "allowance": 156,
+    "rows": {
+     "ident_k2_job_raw": {
+      "E_M1": 201,
+      "E_M2": 268,
+      "E_M1+M2": 469,
+      "false_stops": 235,
+      "stopped_unresolved": 488,
+      "stopped_resolved": 235,
+      "steps_after_stop_unresolved": 10396,
+      "changeplan_resolved_trajectories": 2605
+     },
+     "gate_k6_job_raw": {
+      "E_M1": 43,
+      "E_M2": 107,
+      "E_M1+M2": 150,
+      "false_stops": 62,
+      "stopped_unresolved": 157,
+      "stopped_resolved": 62,
+      "steps_after_stop_unresolved": 2596,
+      "changeplan_resolved_trajectories": 6566
+     },
+     "ident_k2_job_norm2": {
+      "E_M1": 205,
+      "E_M2": 274,
+      "E_M1+M2": 479,
+      "false_stops": 249,
+      "stopped_unresolved": 527,
+      "stopped_resolved": 249,
+      "steps_after_stop_unresolved": 11256,
+      "changeplan_resolved_trajectories": 2690
+     },
+     "stuck_a": {
+      "E_M1": 7,
+      "E_M2": 6,
+      "E_M1+M2": 13,
+      "false_stops": 54,
+      "stopped_unresolved": 162,
+      "stopped_resolved": 54,
+      "steps_after_stop_unresolved": 3083,
+      "changeplan_resolved_trajectories": 0
+     },
+     "stuck_a_loose": {
+      "E_M1": 7,
+      "E_M2": 6,
+      "E_M1+M2": 13,
+      "false_stops": 60,
+      "stopped_unresolved": 163,
+      "stopped_resolved": 60,
+      "steps_after_stop_unresolved": 3097,
+      "changeplan_resolved_trajectories": 0
+     },
+     "step_cap": {
+      "E_M1": 1877,
+      "E_M2": 2302,
+      "E_M1+M2": 4179,
+      "false_stops": 17033,
+      "stopped_unresolved": 21039,
+      "stopped_resolved": 17033,
+      "steps_after_stop_unresolved": 586969,
+      "changeplan_resolved_trajectories": 0
+     }
+    }
+   }
+  }
+ },
+ "post_checks": {
+  "t2": {
+   "rows": 14073,
+   "rows_equal_table": true,
+   "unique_keys": true,
+   "recount_mismatches": [],
+   "lean_vs_python_stop_differences": 0,
+   "decided_by": {
+    "ident_k2_job_raw": "lean",
+    "gate_k6_job_raw": "lean",
+    "ident_k2_job_norm2": "lean"
+   },
+   "freeze_sha256_equal": true,
+   "lean_all_equal": {
+    "ident_k2_job_raw": true,
+    "gate_k6_job_raw": true,
+    "ident_k2_job_norm2": true
+   },
+   "rows_from_part1_dev_repos": 0,
+   "row_keys_sha256_equal_seal": true
+  },
+  "t3": {
+   "rows": 53656,
+   "rows_equal_table": true,
+   "unique_keys": true,
+   "recount_mismatches": [],
+   "lean_vs_python_stop_differences": 0,
+   "decided_by": {
+    "ident_k2_job_raw": "lean",
+    "gate_k6_job_raw": "lean",
+    "ident_k2_job_norm2": "lean"
+   },
+   "freeze_sha256_equal": true,
+   "lean_all_equal": {
+    "ident_k2_job_raw": true,
+    "gate_k6_job_raw": true,
+    "ident_k2_job_norm2": true
+   },
+   "rows_from_oh_dev_repos": 0
+  }
+ },
+ "freeze_sha256": "ca2f4865d29c1ad53edb549ac3b3973f4ba3ffd45cd391b01961bde613b1ea28",
+ "precheck_all_ok": true,
+ "test_runs_log": [
+  {
+   "time": "2026-12-17T18:04:20+09:00",
+   "set": "t2",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "start",
+   "freeze_sha256": "ca2f4865d29c1ad53edb549ac3b3973f4ba3ffd45cd391b01961bde613b1ea28"
+  },
+  {
+   "time": "2026-12-17T18:05:43+09:00",
+   "set": "t2",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "done",
+   "freeze_sha256": "ca2f4865d29c1ad53edb549ac3b3973f4ba3ffd45cd391b01961bde613b1ea28",
+   "out_json": "<release>/2b/out/test/REPLAY2_t2.json",
+   "rows_read": 14073
+  },
+  {
+   "time": "2026-12-17T18:06:05+09:00",
+   "set": "t3",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "start",
+   "freeze_sha256": "ca2f4865d29c1ad53edb549ac3b3973f4ba3ffd45cd391b01961bde613b1ea28"
+  },
+  {
+   "time": "2026-12-17T18:44:42+09:00",
+   "set": "t3",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "done",
+   "freeze_sha256": "ca2f4865d29c1ad53edb549ac3b3973f4ba3ffd45cd391b01961bde613b1ea28",
+   "out_json": "<release>/2b/out/test/REPLAY2_t3.json",
+   "rows_read": 53656
+  }
+ ],
+ "problems": []
+}

@@ -1,0 +1,110 @@
+{
+ "checks": {
+  "c_test_runs_log_empty": {
+   "ok": true,
+   "exists": false,
+   "nonblank_lines": 0
+  },
+  "a1_split_rows_one_side_per_repo": {
+   "ok": true,
+   "repos_on_both_sides": [],
+   "n_repos_on_both_sides": 0,
+   "repos_map_disagrees_with_rows": [],
+   "repos_in_map_without_rows": [],
+   "dev_repos": 255,
+   "test_repos": 262,
+   "dev_rows": 9979,
+   "test_rows": 10031,
+   "dev_instances": 457,
+   "test_instances": 461,
+   "instances_on_both_sides": 0
+  },
+  "a2_split_rule_recomputed": {
+   "ok": true,
+   "differing_repos": 0,
+   "examples": [],
+   "dev_rows": 9979,
+   "test_rows": 10031
+  },
+  "a3_dev_parquet_vs_split_test": {
+   "ok": true,
+   "dev_rows_parquet": 9979,
+   "dev_rows_unique": 9979,
+   "dev_repos_parquet": 255,
+   "dev_instances_parquet": 457,
+   "repo_column_disagrees_with_instance_id": 0,
+   "dev_keys_not_marked_dev_in_split": 0,
+   "dev_parquet_keys_equal_split_dev_keys": true,
+   "dev_repos_in_split_test": 0,
+   "examples": [],
+   "dev_keys_in_split_test": 0,
+   "summary_dev": 9979,
+   "summary_dev_repos": 255,
+   "summary_test": 10031,
+   "summary_test_repos": 262,
+   "summary_matches": true
+  },
+  "b_seal_hashes": {
+   "ok": true,
+   "files": [
+    {
+     "name": "test_parquet",
+     "path": "<vault>/2/sealed/trajs_test.parquet",
+     "seal_sha256": "280eb17a67840ca22b38ce23d0b13f2f7e9a5f329384f8b6c19f67527d54d616",
+     "now_sha256": "280eb17a67840ca22b38ce23d0b13f2f7e9a5f329384f8b6c19f67527d54d616",
+     "equal": true
+    },
+    {
+     "name": "dev_parquet",
+     "path": "<release>/2/data/dev/trajs.parquet",
+     "seal_sha256": "52f37caf391bca1f14377ae45633c77414e6e9a2805ecb4dd0e3dfd3ce9eab23",
+     "now_sha256": "52f37caf391bca1f14377ae45633c77414e6e9a2805ecb4dd0e3dfd3ce9eab23",
+     "equal": true
+    },
+    {
+     "name": "split_json",
+     "path": "<vault>/2/split.json",
+     "seal_sha256": "90d9228580260d338cf15026401be76a8ef54765748622a555c7f1bc11b62cca",
+     "now_sha256": "90d9228580260d338cf15026401be76a8ef54765748622a555c7f1bc11b62cca",
+     "equal": true
+    },
+    {
+     "name": "split_py",
+     "path": "<release>/2/src/split.py",
+     "seal_sha256": "d177de86cd857d1655fbc9f7e630949f69d59acf345cc50b8ad4387800ca2cde",
+     "now_sha256": "d177de86cd857d1655fbc9f7e630949f69d59acf345cc50b8ad4387800ca2cde",
+     "equal": true
+    },
+    {
+     "name": "raw/train-00000-of-00012.parquet",
+     "path": "<vault>/2/raw/train-00000-of-00012.parquet",
+     "seal_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+     "now_sha256": "5a395e8c7bb8ddc4b8f4d268506b3a0e2cf9b5ec3922600117322fe788067a13",
+     "equal": true
+    },
+    {
+     "name": "raw/train-00001-of-00012.parquet",
+     "path": "<vault>/2/raw/train-00001-of-00012.parquet",
+     "seal_sha256": "fca106cce0f09891c2fadc032fb304da9ae5a7c31d2a39eb7ec70a7bdd4a9882",
+     "now_sha256": "fca106cce0f09891c2fadc032fb304da9ae5a7c31d2a39eb7ec70a7bdd4a9882",
+     "equal": true
+    },
+    {
+     "name": "raw/train-00002-of-00012.parquet",
+     "path": "<vault>/2/raw/train-00002-of-00012.parquet",
+     "seal_sha256": "fc28c2ab014c6c90d72026dda9cf8753e37b4b7b128c05c4232980cdcc99f3f7",
+     "now_sha256": "fc28c2ab014c6c90d72026dda9cf8753e37b4b7b128c05c4232980cdcc99f3f7",
+     "equal": true
+    }
+   ],
+   "seal_counts": {
+    "dev": 9979,
+    "test": 10031,
+    "dev_repos": 255,
+    "test_repos": 262
+   },
+   "counts_match_split": true
+  }
+ },
+ "all_ok": true
+}

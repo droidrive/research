@@ -1,0 +1,154 @@
+{
+ "n_trajectories": 9979,
+ "n_resolved": 1791,
+ "n_unresolved": 8188,
+ "check_kinds": {
+  "script": 32365,
+  "pytest": 731,
+  "unittest": 428,
+  "nose": 83,
+  "tox": 20,
+  "setup-test": 1
+ },
+ "check_outcomes": {
+  "none|fully_observed=False": 32384,
+  "pytest|fully_observed=True": 682,
+  "unittest|fully_observed=True": 562
+ },
+ "coverage": {
+  "any_check": 7146,
+  "any_check_share": 0.716104,
+  "test_check": 414,
+  "test_check_share": 0.041487,
+  "fully_observed_test_outcome": 397,
+  "fully_observed_test_outcome_share": 0.039784,
+  "fully_observed_nonempty_failing_set": 252,
+  "fully_observed_nonempty_failing_set_share": 0.025253
+ },
+ "opportunity": {
+  "unresolved_with_3plus_checks_one_scope": 2750,
+  "unresolved_with_3plus_fully_observed_test_checks_one_scope": 80,
+  "npr_total_unresolved_denominator": 264,
+  "unresolved_with_npr": 79,
+  "npr_total_resolved": 79,
+  "resolved_with_npr": 19,
+  "supplementary_script_signature_repeats_unresolved_not_in_metric": 7142,
+  "repos_in_input": 255,
+  "repos_with_unresolved_npr": 38,
+  "top5_repos_share_of_unresolved_npr": 0.420455,
+  "repos_with_resolved_npr_trajectories": 9,
+  "max_resolved_npr_trajectories_in_one_repo": 8
+ },
+ "controllers": {
+  "a_exact": {
+   "E_saved_npr_unresolved": 4,
+   "E_share_of_denominator": 0.015152,
+   "stopped_unresolved": 1259,
+   "stopped_resolved": 52,
+   "false_stops": 52,
+   "false_stop_rate": 0.029034,
+   "success_rate_drop_all_trajectories": 0.005211,
+   "steps_after_stop_unresolved": 32755,
+   "chars_after_stop_unresolved": 65469858,
+   "stop_reasons": {
+    "repeating_action_error": 796,
+    "repeating_action_observation": 205,
+    "repeating_action_observation_pattern": 310
+   }
+  },
+  "a_exact_thought": {
+   "E_saved_npr_unresolved": 3,
+   "E_share_of_denominator": 0.011364,
+   "stopped_unresolved": 1199,
+   "stopped_resolved": 51,
+   "false_stops": 51,
+   "false_stop_rate": 0.028476,
+   "success_rate_drop_all_trajectories": 0.005111,
+   "steps_after_stop_unresolved": 31253,
+   "chars_after_stop_unresolved": 62633233,
+   "stop_reasons": {
+    "repeating_action_error": 787,
+    "repeating_action_observation_pattern": 300,
+    "repeating_action_observation": 163
+   }
+  },
+  "a_exact_loose": {
+   "E_saved_npr_unresolved": 22,
+   "E_share_of_denominator": 0.083333,
+   "stopped_unresolved": 1306,
+   "stopped_resolved": 53,
+   "false_stops": 53,
+   "false_stop_rate": 0.029592,
+   "success_rate_drop_all_trajectories": 0.005311,
+   "steps_after_stop_unresolved": 36497,
+   "chars_after_stop_unresolved": 67772024,
+   "stop_reasons": {
+    "repeating_action_error": 794,
+    "repeating_action_observation": 233,
+    "repeating_action_observation_pattern": 332
+   }
+  },
+  "b_zero_budget": {
+   "E_saved_npr_unresolved": 185,
+   "E_share_of_denominator": 0.700758,
+   "stopped_unresolved": 79,
+   "stopped_resolved": 19,
+   "false_stops": 19,
+   "false_stop_rate": 0.010609,
+   "success_rate_drop_all_trajectories": 0.001904,
+   "steps_after_stop_unresolved": 1279,
+   "chars_after_stop_unresolved": 3038522,
+   "stop_reasons": {
+    "first_no_progress_retry": 98
+   }
+  }
+ },
+ "verdict_b_vs_a": {
+  "a_exact": {
+   "E_a": 4,
+   "E_b": 185,
+   "b_reaches_2E": true,
+   "ratio_b_over_a": 46.25,
+   "count_difference_b_minus_a": 181,
+   "false_stops_a": 52,
+   "false_stops_b": 19,
+   "net_false_stop_increase_b_minus_a": -33,
+   "allowance_floor_n_resolved_over_200": 8,
+   "b_within_allowance": true
+  },
+  "a_exact_thought": {
+   "E_a": 3,
+   "E_b": 185,
+   "b_reaches_2E": true,
+   "ratio_b_over_a": 61.6667,
+   "count_difference_b_minus_a": 182,
+   "false_stops_a": 51,
+   "false_stops_b": 19,
+   "net_false_stop_increase_b_minus_a": -32,
+   "allowance_floor_n_resolved_over_200": 8,
+   "b_within_allowance": true
+  },
+  "a_exact_loose": {
+   "E_a": 22,
+   "E_b": 185,
+   "b_reaches_2E": true,
+   "ratio_b_over_a": 8.4091,
+   "count_difference_b_minus_a": 163,
+   "false_stops_a": 53,
+   "false_stops_b": 19,
+   "net_false_stop_increase_b_minus_a": -34,
+   "allowance_floor_n_resolved_over_200": 8,
+   "b_within_allowance": true
+  }
+ },
+ "input": {
+  "dev_parquet": "data/dev/trajs.parquet",
+  "rows_read": 9979
+ },
+ "baseline_source": {
+  "repo": "OpenHands/OpenHands on GitHub (formerly All-Hands-AI/OpenHands)",
+  "file": "openhands/controller/stuck.py",
+  "commit": "18365e0323d92421ed2cc0b0d80f117056250981",
+  "note": "last commit with the V0 StuckDetector; removed in 180a35f013f7 (2026-04-24)"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "rows": 13418,
+ "adapter_version": "oh-reader-2026-12-17",
+ "lean": {
+  "ident_k2_job_raw": {
+   "decided_by": "lean",
+   "calls": 57080,
+   "input_calls": 57891,
+   "output_lines": 57891,
+   "errors": 0,
+   "n_problems": 0,
+   "python_calls": 57080,
+   "mismatches": 0,
+   "trajectories_differing": 0,
+   "lean_actions": {
+    "explore": 5618,
+    "done": 48476,
+    "changePlan": 2561,
+    "review": 232,
+    "continueWork": 193
+   },
+   "returncode": 0,
+   "seconds_lean": 7.28,
+   "error": null
+  },
+  "gate_k6_job_raw": {
+   "decided_by": "lean",
+   "calls": 57693,
+   "input_calls": 57891,
+   "output_lines": 57891,
+   "errors": 0,
+   "n_problems": 0,
+   "python_calls": 57693,
+   "mismatches": 0,
+   "trajectories_differing": 0,
+   "lean_actions": {
+    "changePlan": 8554,
+    "done": 48881,
+    "continueWork": 199,
+    "review": 59
+   },
+   "returncode": 0,
+   "seconds_lean": 6.83,
+   "error": null
+  }
+ },
+ "install_path_vs_direct_path_differing_trajectories": {
+  "events": 0,
+  "stuck_a": 0,
+  "stuck_a_loose": 0,
+  "primary_lean": 0,
+  "secondary_lean": 0,
+  "last_step": 0
+ }
+}

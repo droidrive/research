@@ -1,0 +1,36 @@
+{
+ "created": "2026-12-17T18:03:39+09:00",
+ "version": "replay2-2026-12-17",
+ "operating_point": {
+  "primary": "ident_k2_job_raw",
+  "secondary": "gate_k6_job_raw",
+  "improved": "ident_k2_job_norm2"
+ },
+ "files": {
+  "2b/src/build_t2.py": "5a6d7b169802814d9d7ab362edb4fef5cba0c4b1b92554633282675da8539c0f",
+  "2b/src/build_t3.py": "a5fccb539b826dc799e0468158e18750774a08a84d9f2d21106bed422e663b0b",
+  "2b/src/controller2.py": "90fd7604091142845ca18ac3a199a84caaee81cb5f493e47d363f333cd8ec3e7",
+  "2b/src/improve.py": "a3445f6df5f8e48e79a32a8c074965d5481019728ef1b5b69ba2bb45d354911d",
+  "2b/src/lean_check_oh.py": "c944b4c70b47e196e7eb0c31f4161616aa51b7425a8a6b2291b1c71ad3b451f5",
+  "2b/src/lean_pilot2.py": "ce4aafeafa5cd0f90e5a37d842b49fd0e7a9aeda30ee6a0ed46176afb306930f",
+  "2b/src/oh_reader_md.py": "d09bfeb6150d8a860b18e7a4d78071a9f8437e0f80192f13fa76bbdc490c5386",
+  "2b/src/parse_oh.py": "453934d0e586da3c85fc61a470873d8a95bdb89f762e181f94069ccc37ebd0a5",
+  "2b/src/replay2.py": "49abe13f8e84068a87231272068ed8aeabcd0af0e90c6842cee7cc0dd8bdfff9",
+  "2b/src/spot_oh.py": "1f325fe73f7c05b6d2656fd2bc24f73b6c52446db7a4f126745cc62cb6260b4a",
+  "2b/src/validate_oh.py": "9efe037f89a2936ed5a7707e121fb0863e650d72d2d5dc630c076d76d4f69269",
+  "2b/lean/Pilot2.lean": "c51a9b9c51a13874e1386ae28c5a949bcd3317fd2770993544a24e6ae31d33eb",
+  "2b/out/IMPROVE.json": "943dd89188e48a8c892eb90c3f03866588a6f8c40a1853e48efa77d14f39cc80",
+  "2b/out/IMPROVE_OPERATING_POINT.json": "f0b05c2e8ebfa70b1562bdf0e75fe028d1712dc0c449b06ca4cf15b0358aa2fd",
+  "2/src/b0_report.py": "44ca07fe057e4abdddc18000ae679f4721268ee2cb89be686be753ebcacf032a",
+  "2/src/gate.py": "6ef81a48c8befaba93d406fd8bbeacfd2370dd56809a7f81661554fba83960dc",
+  "2/src/lean_gate.py": "302c28606b4a06334cfdf1302cb173d288318da9421f4c8a74118f2065ca9ac0",
+  "2/src/m2_render.py": "0d4587e715c7da9f6520cea471af60fabb029ac790e178a7838f38f1c0607cd0",
+  "2/src/m2_report.py": "b0f509a901063457bf6c8d0c9bd388f8991b63d6390e39c495bf698a70eaa1f9",
+  "2/src/metric.py": "a252a6b4cc18762d1909f7b9d820d5768ab9814d1339449fbc813a9bf4ef22fe",
+  "2/src/parse.py": "4c24e4d031cfa64c647fbe4baafbb26b5873eacf9192871c3ec3c76ee110da53",
+  "2/src/replay.py": "d0d189a66977191ba951bd82478f62d307086a016d9c3592ccff4ca34b95803e",
+  "2/src/split.py": "d177de86cd857d1655fbc9f7e630949f69d59acf345cc50b8ad4387800ca2cde",
+  "2/out/OPERATING_POINT.json": "fd6ab3402befffb2fa6bef9b9491de6546fec42305a86f68e4e20288af0326dd",
+  "2/lean/Gate.lean": "8d0223115cee53754d8e597bcbc613e71a34224764c65510fbf585b8b7f2ebb6"
+ }
+}

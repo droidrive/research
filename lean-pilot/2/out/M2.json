@@ -1,0 +1,374 @@
+{
+ "metric_version": "m1m2-2026-12-17",
+ "n_trajectories": 9979,
+ "n_resolved": 1791,
+ "n_unresolved": 8188,
+ "readability": {
+  "script_runs": 32365,
+  "script_runs_fully_observed": 31514,
+  "script_runs_with_final_exception_line": 19661,
+  "trajectories_with_fully_observed_test_result": 397,
+  "trajectories_with_readable_script_exception": 4485,
+  "trajectories_readable_for_m1_or_m2": 4823,
+  "checks_meeting_m1_and_m2_counted_as_m1": 63,
+  "trajectories_readable_for_m1_or_m2_share": 0.483315
+ },
+ "events": {
+  "M1": {
+   "unresolved_events": 264,
+   "unresolved_trajectories_with_any": 79,
+   "resolved_events": 79,
+   "resolved_trajectories_with_any": 19,
+   "repos_with_unresolved_events": 38,
+   "top5_repos_share_of_unresolved_events": 0.420455,
+   "top5_repos": [
+    [
+     "jameslamb__doppel-cli",
+     33
+    ],
+    [
+     "deardurham__ciprs-reader",
+     29
+    ],
+    [
+     "nose-devs__nose2",
+     21
+    ],
+    [
+     "pior__pyramid_useragent",
+     14
+    ],
+    [
+     "pydantic__pydantic",
+     14
+    ]
+   ],
+   "max_unresolved_events_in_one_trajectory": 19,
+   "top10_trajectories_share_of_unresolved_events": 0.386364,
+   "repos_with_resolved_event_trajectories": 9,
+   "max_resolved_event_trajectories_in_one_repo": 8,
+   "cap_E_see_one_first": 185,
+   "cap_share_see_one_first": 0.700758,
+   "fastest_stop_false_stops": 19,
+   "fastest_stop_stopped_resolved": 19,
+   "fastest_stop_steps_after_stop_unresolved": 1279,
+   "fastest_stop_chars_after_stop_unresolved": 3038522
+  },
+  "M2": {
+   "unresolved_events": 6940,
+   "unresolved_trajectories_with_any": 1425,
+   "resolved_events": 622,
+   "resolved_trajectories_with_any": 250,
+   "repos_with_unresolved_events": 211,
+   "top5_repos_share_of_unresolved_events": 0.335303,
+   "top5_repos": [
+    [
+     "pydantic__pydantic",
+     1184
+    ],
+    [
+     "sciunto-org__python-bibtexparser",
+     424
+    ],
+    [
+     "PyCQA__flake8-bugbear",
+     254
+    ],
+    [
+     "tobymao__sqlglot",
+     242
+    ],
+    [
+     "ppizarror__pygame-menu",
+     223
+    ]
+   ],
+   "max_unresolved_events_in_one_trajectory": 70,
+   "top10_trajectories_share_of_unresolved_events": 0.087176,
+   "repos_with_resolved_event_trajectories": 52,
+   "max_resolved_event_trajectories_in_one_repo": 40,
+   "cap_E_see_one_first": 5515,
+   "cap_share_see_one_first": 0.794669,
+   "fastest_stop_false_stops": 250,
+   "fastest_stop_stopped_resolved": 250,
+   "fastest_stop_steps_after_stop_unresolved": 34120,
+   "fastest_stop_chars_after_stop_unresolved": 65093260,
+   "m2_events_bare_exception_type_unresolved": 616,
+   "m2_top_exception_types_unresolved": [
+    [
+     "TypeError",
+     1540
+    ],
+    [
+     "AttributeError",
+     1259
+    ],
+    [
+     "AssertionError",
+     996
+    ],
+    [
+     "ImportError",
+     822
+    ],
+    [
+     "ModuleNotFo\u0075ndError",
+     355
+    ],
+    [
+     "ValueError",
+     255
+    ],
+    [
+     "pydantic.error_wrappers.ValidationError",
+     239
+    ],
+    [
+     "KeyError",
+     122
+    ]
+   ]
+  },
+  "M1+M2": {
+   "unresolved_events": 7204,
+   "unresolved_trajectories_with_any": 1499,
+   "resolved_events": 701,
+   "resolved_trajectories_with_any": 268,
+   "repos_with_unresolved_events": 212,
+   "top5_repos_share_of_unresolved_events": 0.327457,
+   "top5_repos": [
+    [
+     "pydantic__pydantic",
+     1198
+    ],
+    [
+     "sciunto-org__python-bibtexparser",
+     426
+    ],
+    [
+     "PyCQA__flake8-bugbear",
+     268
+    ],
+    [
+     "tobymao__sqlglot",
+     244
+    ],
+    [
+     "ppizarror__pygame-menu",
+     223
+    ]
+   ],
+   "max_unresolved_events_in_one_trajectory": 70,
+   "top10_trajectories_share_of_unresolved_events": 0.083981,
+   "repos_with_resolved_event_trajectories": 54,
+   "max_resolved_event_trajectories_in_one_repo": 40,
+   "cap_E_see_one_first": 5705,
+   "cap_share_see_one_first": 0.791921,
+   "fastest_stop_false_stops": 268,
+   "fastest_stop_stopped_resolved": 268,
+   "fastest_stop_steps_after_stop_unresolved": 35360,
+   "fastest_stop_chars_after_stop_unresolved": 68007626,
+   "m2_events_bare_exception_type_unresolved": 616,
+   "m2_top_exception_types_unresolved": [
+    [
+     "TypeError",
+     1540
+    ],
+    [
+     "AttributeError",
+     1259
+    ],
+    [
+     "AssertionError",
+     996
+    ],
+    [
+     "ImportError",
+     822
+    ],
+    [
+     "ModuleNotFo\u0075ndError",
+     355
+    ],
+    [
+     "ValueError",
+     255
+    ],
+    [
+     "pydantic.error_wrappers.ValidationError",
+     239
+    ],
+    [
+     "KeyError",
+     122
+    ]
+   ]
+  }
+ },
+ "comparators": {
+  "a_exact": {
+   "stopped_unresolved": 1259,
+   "stopped_resolved": 52,
+   "false_stops": 52,
+   "false_stop_rate": 0.029034,
+   "success_rate_drop_all_trajectories": 0.005211,
+   "steps_after_stop_unresolved": 32755,
+   "chars_after_stop_unresolved": 65469858,
+   "tokens_est_after_stop_unresolved": 16367464,
+   "false_stop_allowance": 60,
+   "E_M1": 4,
+   "E_M1_share": 0.015152,
+   "twoE_M1": 8,
+   "cap_reaches_twoE_M1": true,
+   "fastest_stop_within_allowance_M1": true,
+   "E_M2": 1758,
+   "E_M2_share": 0.253314,
+   "twoE_M2": 3516,
+   "cap_reaches_twoE_M2": true,
+   "fastest_stop_within_allowance_M2": false,
+   "E_M1+M2": 1762,
+   "E_M1+M2_share": 0.244586,
+   "twoE_M1+M2": 3524,
+   "cap_reaches_twoE_M1+M2": true,
+   "fastest_stop_within_allowance_M1+M2": false
+  },
+  "a_exact_loose": {
+   "stopped_unresolved": 1306,
+   "stopped_resolved": 53,
+   "false_stops": 53,
+   "false_stop_rate": 0.029592,
+   "success_rate_drop_all_trajectories": 0.005311,
+   "steps_after_stop_unresolved": 36497,
+   "chars_after_stop_unresolved": 67772024,
+   "tokens_est_after_stop_unresolved": 16943006,
+   "false_stop_allowance": 61,
+   "E_M1": 22,
+   "E_M1_share": 0.083333,
+   "twoE_M1": 44,
+   "cap_reaches_twoE_M1": true,
+   "fastest_stop_within_allowance_M1": true,
+   "E_M2": 1892,
+   "E_M2_share": 0.272622,
+   "twoE_M2": 3784,
+   "cap_reaches_twoE_M2": true,
+   "fastest_stop_within_allowance_M2": false,
+   "E_M1+M2": 1914,
+   "E_M1+M2_share": 0.265686,
+   "twoE_M1+M2": 3828,
+   "cap_reaches_twoE_M1+M2": true,
+   "fastest_stop_within_allowance_M1+M2": false
+  }
+ },
+ "allowance_extra_floor_n_resolved_over_200": 8,
+ "kth_event_stop_reference_M1+M2": [
+  {
+   "k": 1,
+   "E": 5705,
+   "E_share": 0.791921,
+   "false_stops": 268,
+   "false_stop_rate": 0.149637,
+   "steps_after_stop_unresolved": 35360,
+   "chars_after_stop_unresolved": 68007626,
+   "within_allowance_a_exact": false,
+   "reaches_twoE_a_exact": true,
+   "within_allowance_a_exact_loose": false,
+   "reaches_twoE_a_exact_loose": true
+  },
+  {
+   "k": 2,
+   "E": 4822,
+   "E_share": 0.66935,
+   "false_stops": 95,
+   "false_stop_rate": 0.053043,
+   "steps_after_stop_unresolved": 21090,
+   "chars_after_stop_unresolved": 38317471,
+   "within_allowance_a_exact": false,
+   "reaches_twoE_a_exact": true,
+   "within_allowance_a_exact_loose": false,
+   "reaches_twoE_a_exact_loose": true
+  },
+  {
+   "k": 3,
+   "E": 4172,
+   "E_share": 0.579123,
+   "false_stops": 52,
+   "false_stop_rate": 0.029034,
+   "steps_after_stop_unresolved": 15167,
+   "chars_after_stop_unresolved": 25504200,
+   "within_allowance_a_exact": true,
+   "reaches_twoE_a_exact": true,
+   "within_allowance_a_exact_loose": true,
+   "reaches_twoE_a_exact_loose": true
+  },
+  {
+   "k": 4,
+   "E": 3658,
+   "E_share": 0.507773,
+   "false_stops": 38,
+   "false_stop_rate": 0.021217,
+   "steps_after_stop_unresolved": 11970,
+   "chars_after_stop_unresolved": 18815708,
+   "within_allowance_a_exact": true,
+   "reaches_twoE_a_exact": true,
+   "within_allowance_a_exact_loose": true,
+   "reaches_twoE_a_exact_loose": false
+  },
+  {
+   "k": 5,
+   "E": 3241,
+   "E_share": 0.449889,
+   "false_stops": 32,
+   "false_stop_rate": 0.017867,
+   "steps_after_stop_unresolved": 9863,
+   "chars_after_stop_unresolved": 14405797,
+   "within_allowance_a_exact": true,
+   "reaches_twoE_a_exact": false,
+   "within_allowance_a_exact_loose": true,
+   "reaches_twoE_a_exact_loose": false
+  },
+  {
+   "k": 6,
+   "E": 2883,
+   "E_share": 0.400194,
+   "false_stops": 25,
+   "false_stop_rate": 0.013959,
+   "steps_after_stop_unresolved": 8402,
+   "chars_after_stop_unresolved": 11575610,
+   "within_allowance_a_exact": true,
+   "reaches_twoE_a_exact": false,
+   "within_allowance_a_exact_loose": true,
+   "reaches_twoE_a_exact_loose": false
+  }
+ ],
+ "kth_selected_by_rule_12_4_vs_a_exact": {
+  "k": 3,
+  "E": 4172,
+  "E_share": 0.579123,
+  "false_stops": 52,
+  "false_stop_rate": 0.029034,
+  "steps_after_stop_unresolved": 15167,
+  "chars_after_stop_unresolved": 25504200,
+  "within_allowance_a_exact": true,
+  "reaches_twoE_a_exact": true,
+  "within_allowance_a_exact_loose": true,
+  "reaches_twoE_a_exact_loose": true
+ },
+ "b0_consistency": {
+  "aggregate_pairs_checked": 16,
+  "aggregate_mismatches": {},
+  "work_rows_compared": 9979,
+  "per_row_stop_mismatches": 0,
+  "per_row_m1_step_mismatches": 0,
+  "reproduces_b0": true
+ },
+ "input": {
+  "dev_parquet": "data/dev/trajs.parquet",
+  "rows_read": 9979
+ },
+ "baseline_source": {
+  "repo": "OpenHands/OpenHands on GitHub (formerly All-Hands-AI/OpenHands)",
+  "file": "openhands/controller/stuck.py",
+  "commit": "18365e0323d92421ed2cc0b0d80f117056250981",
+  "note": "last commit with the V0 StuckDetector; removed in 180a35f013f7 (2026-04-24)"
+ }
+}

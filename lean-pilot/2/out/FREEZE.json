@@ -1,0 +1,20 @@
+{
+ "created": "2026-12-17T13:41:14+09:00",
+ "operating_point": {
+  "primary": "ident_k2_job_raw",
+  "secondary": "gate_k6_job_raw"
+ },
+ "files": {
+  "src/b0_report.py": "44ca07fe057e4abdddc18000ae679f4721268ee2cb89be686be753ebcacf032a",
+  "src/gate.py": "6ef81a48c8befaba93d406fd8bbeacfd2370dd56809a7f81661554fba83960dc",
+  "src/lean_gate.py": "302c28606b4a06334cfdf1302cb173d288318da9421f4c8a74118f2065ca9ac0",
+  "src/m2_render.py": "0d4587e715c7da9f6520cea471af60fabb029ac790e178a7838f38f1c0607cd0",
+  "src/m2_report.py": "b0f509a901063457bf6c8d0c9bd388f8991b63d6390e39c495bf698a70eaa1f9",
+  "src/metric.py": "a252a6b4cc18762d1909f7b9d820d5768ab9814d1339449fbc813a9bf4ef22fe",
+  "src/parse.py": "4c24e4d031cfa64c647fbe4baafbb26b5873eacf9192871c3ec3c76ee110da53",
+  "src/replay.py": "d0d189a66977191ba951bd82478f62d307086a016d9c3592ccff4ca34b95803e",
+  "src/split.py": "d177de86cd857d1655fbc9f7e630949f69d59acf345cc50b8ad4387800ca2cde",
+  "out/OPERATING_POINT.json": "fd6ab3402befffb2fa6bef9b9491de6546fec42305a86f68e4e20288af0326dd",
+  "lean/Gate.lean": "8d0223115cee53754d8e597bcbc613e71a34224764c65510fbf585b8b7f2ebb6"
+ }
+}

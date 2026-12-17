@@ -1,0 +1,1557 @@
+{
+ "version": "improve-b2-2026-12-17",
+ "controller2_version": "controller2-2026-12-17",
+ "gate_ident_version": "ident-b1-2026-12-17",
+ "metric_version": "m1m2-2026-12-17",
+ "created": "2026-12-17T16:50:54+09:00",
+ "input": {
+  "dev_parquet": "../2/data/dev/trajs.parquet",
+  "rows_read": 9979,
+  "sha256": "52f37caf391bca1f14377ae45633c77414e6e9a2805ecb4dd0e3dfd3ce9eab23"
+ },
+ "declared_candidates": [
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_all_R1",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "all",
+   "R": 1
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_all_R2",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "all",
+   "R": 2
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_all_R3",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "all",
+   "R": 3
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_all_R4",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "all",
+   "R": 4
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_rae_R1",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "rae",
+   "R": 1
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_rae_R2",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "rae",
+   "R": 2
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_rae_R3",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "rae",
+   "R": 3
+  },
+  {
+   "group": "a",
+   "name": "ident_k2_job_raw+sd_rae_R4",
+   "k": 2,
+   "pool": "job",
+   "detect": "raw",
+   "family": "ident",
+   "sd": "rae",
+   "R": 4
+  },
+  {
+   "group": "b",
+   "name": "ident_k2_job_norm2",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "none",
+   "R": 0
+  },
+  {
+   "group": "b",
+   "name": "ident_k3_job_norm2",
+   "k": 3,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "none",
+   "R": 0
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_all_R1",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "all",
+   "R": 1
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_all_R2",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "all",
+   "R": 2
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_all_R3",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "all",
+   "R": 3
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_all_R4",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "all",
+   "R": 4
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_rae_R1",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "rae",
+   "R": 1
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_rae_R2",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "rae",
+   "R": 2
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_rae_R3",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "rae",
+   "R": 3
+  },
+  {
+   "group": "c",
+   "name": "ident_k2_job_norm2+sd_rae_R4",
+   "k": 2,
+   "pool": "job",
+   "detect": "norm2",
+   "family": "ident",
+   "sd": "rae",
+   "R": 4
+  }
+ ],
+ "references": {
+  "no_control": "never stops",
+  "stuck_a": "StuckDetector (a), the frozen port parse.ExactMatchDetector('command','text')",
+  "frozen:ident_k2_job_raw": "the frozen primary ident_k2_job_raw (frozen gate.GateState)",
+  "ident_k2_job_raw": "the same primary through controller2 (check row; must equal the frozen one)"
+ },
+ "gate_only_rows": {},
+ "table": {
+  "n_trajectories": 9979,
+  "n_resolved": 1791,
+  "n_unresolved": 8188,
+  "denominator_unresolved_events": {
+   "M1": 264,
+   "M2": 6940,
+   "M1+M2": 7204
+  },
+  "rows": {
+   "no_control": {
+    "name": "no_control",
+    "E_M1": 0,
+    "E_M1_share": 0.0,
+    "E_M2": 0,
+    "E_M2_share": 0.0,
+    "E_M1+M2": 0,
+    "E_M1+M2_share": 0.0,
+    "stopped_unresolved": 0,
+    "stopped_resolved": 0,
+    "false_stops": 0,
+    "false_stop_rate": 0.0,
+    "success_rate_drop_all_trajectories": 0.0,
+    "steps_after_stop_unresolved": 0,
+    "chars_after_stop_unresolved": 0,
+    "tokens_est_after_stop_unresolved": 0,
+    "changeplan_resolved_trajectories": 0,
+    "changeplan_resolved_rate": 0.0,
+    "changeplan_resolved_total": 0,
+    "changeplan_unresolved_trajectories": 0,
+    "changeplan_unresolved_total": 0,
+    "stalls_before_stop": {
+     "res_identical": 0,
+     "res_new_failure": 0,
+     "unres_identical": 0,
+     "unres_new_failure": 0,
+     "fs_identical": 0,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 0,
+    "explore_unresolved_total": 0
+   },
+   "stuck_a": {
+    "name": "stuck_a",
+    "E_M1": 4,
+    "E_M1_share": 0.015152,
+    "E_M2": 1758,
+    "E_M2_share": 0.253314,
+    "E_M1+M2": 1762,
+    "E_M1+M2_share": 0.244586,
+    "stopped_unresolved": 1259,
+    "stopped_resolved": 52,
+    "false_stops": 52,
+    "false_stop_rate": 0.029034,
+    "success_rate_drop_all_trajectories": 0.005211,
+    "steps_after_stop_unresolved": 32755,
+    "chars_after_stop_unresolved": 65469858,
+    "tokens_est_after_stop_unresolved": 16367464,
+    "changeplan_resolved_trajectories": 0,
+    "changeplan_resolved_rate": 0.0,
+    "changeplan_resolved_total": 0,
+    "changeplan_unresolved_trajectories": 0,
+    "changeplan_unresolved_total": 0,
+    "stalls_before_stop": {
+     "res_identical": 0,
+     "res_new_failure": 0,
+     "unres_identical": 0,
+     "unres_new_failure": 0,
+     "fs_identical": 0,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 0,
+    "explore_unresolved_total": 0
+   },
+   "frozen:ident_k2_job_raw": {
+    "name": "frozen:ident_k2_job_raw",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4075,
+    "E_M2_share": 0.587176,
+    "E_M1+M2": 4177,
+    "E_M1+M2_share": 0.579817,
+    "stopped_unresolved": 653,
+    "stopped_resolved": 52,
+    "false_stops": 52,
+    "false_stop_rate": 0.029034,
+    "success_rate_drop_all_trajectories": 0.005211,
+    "steps_after_stop_unresolved": 15247,
+    "chars_after_stop_unresolved": 25685376,
+    "tokens_est_after_stop_unresolved": 6421344,
+    "changeplan_resolved_trajectories": 268,
+    "changeplan_resolved_rate": 0.149637,
+    "changeplan_resolved_total": 363,
+    "changeplan_unresolved_trajectories": 1501,
+    "changeplan_unresolved_total": 2387,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3040,
+     "unres_new_failure": 0,
+     "fs_identical": 156,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 896,
+    "explore_unresolved_total": 6115
+   },
+   "ident_k2_job_raw": {
+    "name": "ident_k2_job_raw",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4075,
+    "E_M2_share": 0.587176,
+    "E_M1+M2": 4177,
+    "E_M1+M2_share": 0.579817,
+    "stopped_unresolved": 653,
+    "stopped_resolved": 52,
+    "false_stops": 52,
+    "false_stop_rate": 0.029034,
+    "success_rate_drop_all_trajectories": 0.005211,
+    "steps_after_stop_unresolved": 15247,
+    "chars_after_stop_unresolved": 25685376,
+    "tokens_est_after_stop_unresolved": 6421344,
+    "changeplan_resolved_trajectories": 268,
+    "changeplan_resolved_rate": 0.149637,
+    "changeplan_resolved_total": 363,
+    "changeplan_unresolved_trajectories": 1501,
+    "changeplan_unresolved_total": 2387,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3040,
+     "unres_new_failure": 0,
+     "fs_identical": 156,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 896,
+    "explore_unresolved_total": 6115,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "none",
+    "R": 0,
+    "group": "check"
+   },
+   "ident_k2_job_raw+sd_all_R1": {
+    "name": "ident_k2_job_raw+sd_all_R1",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4222,
+    "E_M2_share": 0.608357,
+    "E_M1+M2": 4324,
+    "E_M1+M2_share": 0.600222,
+    "stopped_unresolved": 1741,
+    "stopped_resolved": 97,
+    "false_stops": 97,
+    "false_stop_rate": 0.05416,
+    "success_rate_drop_all_trajectories": 0.00972,
+    "steps_after_stop_unresolved": 43628,
+    "chars_after_stop_unresolved": 84441903,
+    "tokens_est_after_stop_unresolved": 21110475,
+    "changeplan_resolved_trajectories": 261,
+    "changeplan_resolved_rate": 0.145729,
+    "changeplan_resolved_total": 353,
+    "changeplan_unresolved_trajectories": 1449,
+    "changeplan_unresolved_total": 2283,
+    "stalls_before_stop": {
+     "res_identical": 403,
+     "res_new_failure": 0,
+     "unres_identical": 2893,
+     "unres_new_failure": 0,
+     "fs_identical": 165,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 882,
+    "explore_unresolved_total": 5949,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "all",
+    "R": 1,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_all_R2": {
+    "name": "ident_k2_job_raw+sd_all_R2",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4138,
+    "E_M2_share": 0.596254,
+    "E_M1+M2": 4240,
+    "E_M1+M2_share": 0.588562,
+    "stopped_unresolved": 1589,
+    "stopped_resolved": 85,
+    "false_stops": 85,
+    "false_stop_rate": 0.04746,
+    "success_rate_drop_all_trajectories": 0.008518,
+    "steps_after_stop_unresolved": 39777,
+    "chars_after_stop_unresolved": 74198977,
+    "tokens_est_after_stop_unresolved": 18549744,
+    "changeplan_resolved_trajectories": 296,
+    "changeplan_resolved_rate": 0.165271,
+    "changeplan_resolved_total": 405,
+    "changeplan_unresolved_trajectories": 2430,
+    "changeplan_unresolved_total": 3488,
+    "stalls_before_stop": {
+     "res_identical": 409,
+     "res_new_failure": 0,
+     "unres_identical": 2977,
+     "unres_new_failure": 0,
+     "fs_identical": 169,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 885,
+    "explore_unresolved_total": 6054,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "all",
+    "R": 2,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_all_R3": {
+    "name": "ident_k2_job_raw+sd_all_R3",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4109,
+    "E_M2_share": 0.592075,
+    "E_M1+M2": 4211,
+    "E_M1+M2_share": 0.584536,
+    "stopped_unresolved": 1511,
+    "stopped_resolved": 78,
+    "false_stops": 78,
+    "false_stop_rate": 0.043551,
+    "success_rate_drop_all_trajectories": 0.007816,
+    "steps_after_stop_unresolved": 37620,
+    "chars_after_stop_unresolved": 68208575,
+    "tokens_est_after_stop_unresolved": 17052143,
+    "changeplan_resolved_trajectories": 296,
+    "changeplan_resolved_rate": 0.165271,
+    "changeplan_resolved_total": 444,
+    "changeplan_unresolved_trajectories": 2430,
+    "changeplan_unresolved_total": 4463,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3006,
+     "unres_new_failure": 0,
+     "fs_identical": 171,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 890,
+    "explore_unresolved_total": 6078,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "all",
+    "R": 3,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_all_R4": {
+    "name": "ident_k2_job_raw+sd_all_R4",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4100,
+    "E_M2_share": 0.590778,
+    "E_M1+M2": 4202,
+    "E_M1+M2_share": 0.583287,
+    "stopped_unresolved": 1461,
+    "stopped_resolved": 76,
+    "false_stops": 76,
+    "false_stop_rate": 0.042434,
+    "success_rate_drop_all_trajectories": 0.007616,
+    "steps_after_stop_unresolved": 36280,
+    "chars_after_stop_unresolved": 64101457,
+    "tokens_est_after_stop_unresolved": 16025364,
+    "changeplan_resolved_trajectories": 296,
+    "changeplan_resolved_rate": 0.165271,
+    "changeplan_resolved_total": 470,
+    "changeplan_unresolved_trajectories": 2430,
+    "changeplan_unresolved_total": 5338,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3015,
+     "unres_new_failure": 0,
+     "fs_identical": 169,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 896,
+    "explore_unresolved_total": 6093,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "all",
+    "R": 4,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_rae_R1": {
+    "name": "ident_k2_job_raw+sd_rae_R1",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4189,
+    "E_M2_share": 0.603602,
+    "E_M1+M2": 4291,
+    "E_M1+M2_share": 0.595641,
+    "stopped_unresolved": 1368,
+    "stopped_resolved": 83,
+    "false_stops": 83,
+    "false_stop_rate": 0.046343,
+    "success_rate_drop_all_trajectories": 0.008317,
+    "steps_after_stop_unresolved": 31491,
+    "chars_after_stop_unresolved": 66635863,
+    "tokens_est_after_stop_unresolved": 16658965,
+    "changeplan_resolved_trajectories": 261,
+    "changeplan_resolved_rate": 0.145729,
+    "changeplan_resolved_total": 353,
+    "changeplan_unresolved_trajectories": 1455,
+    "changeplan_unresolved_total": 2302,
+    "stalls_before_stop": {
+     "res_identical": 403,
+     "res_new_failure": 0,
+     "unres_identical": 2926,
+     "unres_new_failure": 0,
+     "fs_identical": 157,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 888,
+    "explore_unresolved_total": 5974,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "rae",
+    "R": 1,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_rae_R2": {
+    "name": "ident_k2_job_raw+sd_rae_R2",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4126,
+    "E_M2_share": 0.594524,
+    "E_M1+M2": 4228,
+    "E_M1+M2_share": 0.586896,
+    "stopped_unresolved": 1231,
+    "stopped_resolved": 72,
+    "false_stops": 72,
+    "false_stop_rate": 0.040201,
+    "success_rate_drop_all_trajectories": 0.007215,
+    "steps_after_stop_unresolved": 28270,
+    "chars_after_stop_unresolved": 58498175,
+    "tokens_est_after_stop_unresolved": 14624543,
+    "changeplan_resolved_trajectories": 288,
+    "changeplan_resolved_rate": 0.160804,
+    "changeplan_resolved_total": 391,
+    "changeplan_unresolved_trajectories": 2098,
+    "changeplan_unresolved_total": 3094,
+    "stalls_before_stop": {
+     "res_identical": 409,
+     "res_new_failure": 0,
+     "unres_identical": 2989,
+     "unres_new_failure": 0,
+     "fs_identical": 161,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 891,
+    "explore_unresolved_total": 6059,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "rae",
+    "R": 2,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_rae_R3": {
+    "name": "ident_k2_job_raw+sd_rae_R3",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4105,
+    "E_M2_share": 0.591499,
+    "E_M1+M2": 4207,
+    "E_M1+M2_share": 0.583981,
+    "stopped_unresolved": 1169,
+    "stopped_resolved": 65,
+    "false_stops": 65,
+    "false_stop_rate": 0.036293,
+    "success_rate_drop_all_trajectories": 0.006514,
+    "steps_after_stop_unresolved": 26610,
+    "chars_after_stop_unresolved": 53836333,
+    "tokens_est_after_stop_unresolved": 13459083,
+    "changeplan_resolved_trajectories": 288,
+    "changeplan_resolved_rate": 0.160804,
+    "changeplan_resolved_total": 417,
+    "changeplan_unresolved_trajectories": 2098,
+    "changeplan_unresolved_total": 3702,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3010,
+     "unres_new_failure": 0,
+     "fs_identical": 163,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 896,
+    "explore_unresolved_total": 6082,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "rae",
+    "R": 3,
+    "group": "a"
+   },
+   "ident_k2_job_raw+sd_rae_R4": {
+    "name": "ident_k2_job_raw+sd_rae_R4",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4097,
+    "E_M2_share": 0.590346,
+    "E_M1+M2": 4199,
+    "E_M1+M2_share": 0.582871,
+    "stopped_unresolved": 1132,
+    "stopped_resolved": 64,
+    "false_stops": 64,
+    "false_stop_rate": 0.035734,
+    "success_rate_drop_all_trajectories": 0.006413,
+    "steps_after_stop_unresolved": 25593,
+    "chars_after_stop_unresolved": 50784972,
+    "tokens_est_after_stop_unresolved": 12696243,
+    "changeplan_resolved_trajectories": 288,
+    "changeplan_resolved_rate": 0.160804,
+    "changeplan_resolved_total": 430,
+    "changeplan_unresolved_trajectories": 2098,
+    "changeplan_unresolved_total": 4233,
+    "stalls_before_stop": {
+     "res_identical": 415,
+     "res_new_failure": 0,
+     "unres_identical": 3018,
+     "unres_new_failure": 0,
+     "fs_identical": 161,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 896,
+    "explore_unresolved_total": 6096,
+    "k": 2,
+    "pool": "job",
+    "detect": "raw",
+    "family": "ident",
+    "sd": "rae",
+    "R": 4,
+    "group": "a"
+   },
+   "ident_k2_job_norm2": {
+    "name": "ident_k2_job_norm2",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4083,
+    "E_M2_share": 0.588329,
+    "E_M1+M2": 4185,
+    "E_M1+M2_share": 0.580927,
+    "stopped_unresolved": 670,
+    "stopped_resolved": 55,
+    "false_stops": 55,
+    "false_stop_rate": 0.030709,
+    "success_rate_drop_all_trajectories": 0.005512,
+    "steps_after_stop_unresolved": 15453,
+    "chars_after_stop_unresolved": 26071836,
+    "tokens_est_after_stop_unresolved": 6517959,
+    "changeplan_resolved_trajectories": 281,
+    "changeplan_resolved_rate": 0.156896,
+    "changeplan_resolved_total": 383,
+    "changeplan_unresolved_trajectories": 1535,
+    "changeplan_unresolved_total": 2443,
+    "stalls_before_stop": {
+     "res_identical": 438,
+     "res_new_failure": 0,
+     "unres_identical": 3113,
+     "unres_new_failure": 0,
+     "fs_identical": 165,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 857,
+    "explore_unresolved_total": 5996,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "none",
+    "R": 0,
+    "group": "b"
+   },
+   "ident_k3_job_norm2": {
+    "name": "ident_k3_job_norm2",
+    "E_M1": 76,
+    "E_M1_share": 0.287879,
+    "E_M2": 3593,
+    "E_M2_share": 0.517723,
+    "E_M1+M2": 3669,
+    "E_M1+M2_share": 0.5093,
+    "stopped_unresolved": 527,
+    "stopped_resolved": 41,
+    "false_stops": 41,
+    "false_stop_rate": 0.022892,
+    "success_rate_drop_all_trajectories": 0.004109,
+    "steps_after_stop_unresolved": 12201,
+    "chars_after_stop_unresolved": 19203092,
+    "tokens_est_after_stop_unresolved": 4800773,
+    "changeplan_resolved_trajectories": 281,
+    "changeplan_resolved_rate": 0.156896,
+    "changeplan_resolved_total": 438,
+    "changeplan_unresolved_trajectories": 1535,
+    "changeplan_unresolved_total": 3113,
+    "stalls_before_stop": {
+     "res_identical": 479,
+     "res_new_failure": 0,
+     "unres_identical": 3640,
+     "unres_new_failure": 0,
+     "fs_identical": 164,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 867,
+    "explore_unresolved_total": 6155,
+    "k": 3,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "none",
+    "R": 0,
+    "group": "b"
+   },
+   "ident_k2_job_norm2+sd_all_R1": {
+    "name": "ident_k2_job_norm2+sd_all_R1",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4230,
+    "E_M2_share": 0.60951,
+    "E_M1+M2": 4332,
+    "E_M1+M2_share": 0.601333,
+    "stopped_unresolved": 1758,
+    "stopped_resolved": 100,
+    "false_stops": 100,
+    "false_stop_rate": 0.055835,
+    "success_rate_drop_all_trajectories": 0.010021,
+    "steps_after_stop_unresolved": 43834,
+    "chars_after_stop_unresolved": 84828363,
+    "tokens_est_after_stop_unresolved": 21207090,
+    "changeplan_resolved_trajectories": 275,
+    "changeplan_resolved_rate": 0.153546,
+    "changeplan_resolved_total": 375,
+    "changeplan_unresolved_trajectories": 1483,
+    "changeplan_unresolved_total": 2339,
+    "stalls_before_stop": {
+     "res_identical": 428,
+     "res_new_failure": 0,
+     "unres_identical": 2966,
+     "unres_new_failure": 0,
+     "fs_identical": 178,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 843,
+    "explore_unresolved_total": 5830,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "all",
+    "R": 1,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_all_R2": {
+    "name": "ident_k2_job_norm2+sd_all_R2",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4146,
+    "E_M2_share": 0.597406,
+    "E_M1+M2": 4248,
+    "E_M1+M2_share": 0.589672,
+    "stopped_unresolved": 1606,
+    "stopped_resolved": 88,
+    "false_stops": 88,
+    "false_stop_rate": 0.049135,
+    "success_rate_drop_all_trajectories": 0.008819,
+    "steps_after_stop_unresolved": 39983,
+    "chars_after_stop_unresolved": 74585437,
+    "tokens_est_after_stop_unresolved": 18646359,
+    "changeplan_resolved_trajectories": 308,
+    "changeplan_resolved_rate": 0.171971,
+    "changeplan_resolved_total": 425,
+    "changeplan_unresolved_trajectories": 2462,
+    "changeplan_unresolved_total": 3544,
+    "stalls_before_stop": {
+     "res_identical": 432,
+     "res_new_failure": 0,
+     "unres_identical": 3050,
+     "unres_new_failure": 0,
+     "fs_identical": 180,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 846,
+    "explore_unresolved_total": 5935,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "all",
+    "R": 2,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_all_R3": {
+    "name": "ident_k2_job_norm2+sd_all_R3",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4117,
+    "E_M2_share": 0.593228,
+    "E_M1+M2": 4219,
+    "E_M1+M2_share": 0.585647,
+    "stopped_unresolved": 1528,
+    "stopped_resolved": 81,
+    "false_stops": 81,
+    "false_stop_rate": 0.045226,
+    "success_rate_drop_all_trajectories": 0.008117,
+    "steps_after_stop_unresolved": 37826,
+    "chars_after_stop_unresolved": 68595035,
+    "tokens_est_after_stop_unresolved": 17148758,
+    "changeplan_resolved_trajectories": 308,
+    "changeplan_resolved_rate": 0.171971,
+    "changeplan_resolved_total": 464,
+    "changeplan_unresolved_trajectories": 2462,
+    "changeplan_unresolved_total": 4519,
+    "stalls_before_stop": {
+     "res_identical": 438,
+     "res_new_failure": 0,
+     "unres_identical": 3079,
+     "unres_new_failure": 0,
+     "fs_identical": 180,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 851,
+    "explore_unresolved_total": 5959,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "all",
+    "R": 3,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_all_R4": {
+    "name": "ident_k2_job_norm2+sd_all_R4",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4108,
+    "E_M2_share": 0.591931,
+    "E_M1+M2": 4210,
+    "E_M1+M2_share": 0.584398,
+    "stopped_unresolved": 1478,
+    "stopped_resolved": 79,
+    "false_stops": 79,
+    "false_stop_rate": 0.044109,
+    "success_rate_drop_all_trajectories": 0.007917,
+    "steps_after_stop_unresolved": 36486,
+    "chars_after_stop_unresolved": 64487917,
+    "tokens_est_after_stop_unresolved": 16121979,
+    "changeplan_resolved_trajectories": 308,
+    "changeplan_resolved_rate": 0.171971,
+    "changeplan_resolved_total": 490,
+    "changeplan_unresolved_trajectories": 2462,
+    "changeplan_unresolved_total": 5394,
+    "stalls_before_stop": {
+     "res_identical": 438,
+     "res_new_failure": 0,
+     "unres_identical": 3088,
+     "unres_new_failure": 0,
+     "fs_identical": 178,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 857,
+    "explore_unresolved_total": 5974,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "all",
+    "R": 4,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_rae_R1": {
+    "name": "ident_k2_job_norm2+sd_rae_R1",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4197,
+    "E_M2_share": 0.604755,
+    "E_M1+M2": 4299,
+    "E_M1+M2_share": 0.596752,
+    "stopped_unresolved": 1385,
+    "stopped_resolved": 86,
+    "false_stops": 86,
+    "false_stop_rate": 0.048018,
+    "success_rate_drop_all_trajectories": 0.008618,
+    "steps_after_stop_unresolved": 31697,
+    "chars_after_stop_unresolved": 67022323,
+    "tokens_est_after_stop_unresolved": 16755580,
+    "changeplan_resolved_trajectories": 275,
+    "changeplan_resolved_rate": 0.153546,
+    "changeplan_resolved_total": 375,
+    "changeplan_unresolved_trajectories": 1489,
+    "changeplan_unresolved_total": 2358,
+    "stalls_before_stop": {
+     "res_identical": 428,
+     "res_new_failure": 0,
+     "unres_identical": 2999,
+     "unres_new_failure": 0,
+     "fs_identical": 170,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 849,
+    "explore_unresolved_total": 5855,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "rae",
+    "R": 1,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_rae_R2": {
+    "name": "ident_k2_job_norm2+sd_rae_R2",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4134,
+    "E_M2_share": 0.595677,
+    "E_M1+M2": 4236,
+    "E_M1+M2_share": 0.588007,
+    "stopped_unresolved": 1248,
+    "stopped_resolved": 75,
+    "false_stops": 75,
+    "false_stop_rate": 0.041876,
+    "success_rate_drop_all_trajectories": 0.007516,
+    "steps_after_stop_unresolved": 28476,
+    "chars_after_stop_unresolved": 58884635,
+    "tokens_est_after_stop_unresolved": 14721158,
+    "changeplan_resolved_trajectories": 300,
+    "changeplan_resolved_rate": 0.167504,
+    "changeplan_resolved_total": 411,
+    "changeplan_unresolved_trajectories": 2132,
+    "changeplan_unresolved_total": 3150,
+    "stalls_before_stop": {
+     "res_identical": 432,
+     "res_new_failure": 0,
+     "unres_identical": 3062,
+     "unres_new_failure": 0,
+     "fs_identical": 172,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 852,
+    "explore_unresolved_total": 5940,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "rae",
+    "R": 2,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_rae_R3": {
+    "name": "ident_k2_job_norm2+sd_rae_R3",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4113,
+    "E_M2_share": 0.592651,
+    "E_M1+M2": 4215,
+    "E_M1+M2_share": 0.585092,
+    "stopped_unresolved": 1186,
+    "stopped_resolved": 68,
+    "false_stops": 68,
+    "false_stop_rate": 0.037968,
+    "success_rate_drop_all_trajectories": 0.006814,
+    "steps_after_stop_unresolved": 26816,
+    "chars_after_stop_unresolved": 54222793,
+    "tokens_est_after_stop_unresolved": 13555698,
+    "changeplan_resolved_trajectories": 300,
+    "changeplan_resolved_rate": 0.167504,
+    "changeplan_resolved_total": 437,
+    "changeplan_unresolved_trajectories": 2132,
+    "changeplan_unresolved_total": 3758,
+    "stalls_before_stop": {
+     "res_identical": 438,
+     "res_new_failure": 0,
+     "unres_identical": 3083,
+     "unres_new_failure": 0,
+     "fs_identical": 172,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 857,
+    "explore_unresolved_total": 5963,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "rae",
+    "R": 3,
+    "group": "c"
+   },
+   "ident_k2_job_norm2+sd_rae_R4": {
+    "name": "ident_k2_job_norm2+sd_rae_R4",
+    "E_M1": 102,
+    "E_M1_share": 0.386364,
+    "E_M2": 4105,
+    "E_M2_share": 0.591499,
+    "E_M1+M2": 4207,
+    "E_M1+M2_share": 0.583981,
+    "stopped_unresolved": 1149,
+    "stopped_resolved": 67,
+    "false_stops": 67,
+    "false_stop_rate": 0.037409,
+    "success_rate_drop_all_trajectories": 0.006714,
+    "steps_after_stop_unresolved": 25799,
+    "chars_after_stop_unresolved": 51171432,
+    "tokens_est_after_stop_unresolved": 12792858,
+    "changeplan_resolved_trajectories": 300,
+    "changeplan_resolved_rate": 0.167504,
+    "changeplan_resolved_total": 450,
+    "changeplan_unresolved_trajectories": 2132,
+    "changeplan_unresolved_total": 4289,
+    "stalls_before_stop": {
+     "res_identical": 438,
+     "res_new_failure": 0,
+     "unres_identical": 3091,
+     "unres_new_failure": 0,
+     "fs_identical": 170,
+     "fs_new_failure": 0
+    },
+    "explore_resolved_total": 857,
+    "explore_unresolved_total": 5977,
+    "k": 2,
+    "pool": "job",
+    "detect": "norm2",
+    "family": "ident",
+    "sd": "rae",
+    "R": 4,
+    "group": "c"
+   }
+  }
+ },
+ "selection": {
+  "rule": "spec B (PUSH2-2026-12-17.md): qualify = dev false stops <= StuckDetector (a) dev false stops + floor(n_resolved/200) AND dev E(M1+M2) >= the frozen primary's dev E(M1+M2); choose the qualifying candidate with the most steps after the stop in unresolved trajectories; if none qualifies, no improved version",
+  "tie_breaks": "fewer false stops; larger E(M1+M2); fewer resolved trajectories with a notification; earlier in the declared order",
+  "allowance_false_stops": 60,
+  "stuck_a_false_stops": 52,
+  "allowance_extra_floor_n_resolved_over_200": 8,
+  "E_threshold_frozen_primary": 4177,
+  "frozen_primary_steps_after_stop_unresolved": 15247,
+  "n_candidates": 18,
+  "verdict": {
+   "ident_k2_job_raw+sd_all_R1": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_all_R2": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_all_R3": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_all_R4": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_rae_R1": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_rae_R2": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_rae_R3": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_raw+sd_rae_R4": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2": {
+    "false_stops_ok": true,
+    "E_ok": true,
+    "qualifies": true
+   },
+   "ident_k3_job_norm2": {
+    "false_stops_ok": true,
+    "E_ok": false,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_all_R1": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_all_R2": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_all_R3": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_all_R4": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_rae_R1": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_rae_R2": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_rae_R3": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   },
+   "ident_k2_job_norm2+sd_rae_R4": {
+    "false_stops_ok": false,
+    "E_ok": true,
+    "qualifies": false
+   }
+  },
+  "qualifying": [
+   "ident_k2_job_norm2"
+  ],
+  "chosen": "ident_k2_job_norm2",
+  "outcome": "ident_k2_job_norm2"
+ },
+ "extras": {
+  "stuck_a": {
+   "stopped_unresolved_by": {
+    "sd": 1259
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 32755
+   },
+   "false_stops_by": {
+    "sd": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 0,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "frozen:ident_k2_job_raw": {
+   "stopped_unresolved_by": {
+    "gate_review": 653
+   },
+   "steps_after_stop_unresolved_by": {
+    "gate_review": 15247
+   },
+   "false_stops_by": {
+    "gate_review": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 268,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_raw+sd_all_R1": {
+   "stopped_unresolved_by": {
+    "sd": 1141,
+    "gate_review": 600
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 29822,
+    "gate_review": 13806
+   },
+   "false_stops_by": {
+    "sd": 47,
+    "gate_review": 50
+   },
+   "resolved_trajectories_with_gate_changeplan": 261,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_raw+sd_all_R2": {
+   "stopped_unresolved_by": {
+    "sd": 959,
+    "gate_review": 630
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 25152,
+    "gate_review": 14625
+   },
+   "false_stops_by": {
+    "sd": 34,
+    "gate_review": 51
+   },
+   "resolved_trajectories_with_gate_changeplan": 265,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_raw+sd_all_R3": {
+   "stopped_unresolved_by": {
+    "sd": 868,
+    "gate_review": 643
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 22564,
+    "gate_review": 15056
+   },
+   "false_stops_by": {
+    "sd": 26,
+    "gate_review": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 268,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_raw+sd_all_R4": {
+   "stopped_unresolved_by": {
+    "sd": 816,
+    "gate_review": 645
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 21208,
+    "gate_review": 15072
+   },
+   "false_stops_by": {
+    "sd": 24,
+    "gate_review": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 268,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_raw+sd_rae_R1": {
+   "stopped_unresolved_by": {
+    "sd": 744,
+    "gate_review": 624
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 16848,
+    "gate_review": 14643
+   },
+   "false_stops_by": {
+    "sd": 33,
+    "gate_review": 50
+   },
+   "resolved_trajectories_with_gate_changeplan": 261,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_raw+sd_rae_R2": {
+   "stopped_unresolved_by": {
+    "sd": 592,
+    "gate_review": 639
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 13335,
+    "gate_review": 14935
+   },
+   "false_stops_by": {
+    "sd": 21,
+    "gate_review": 51
+   },
+   "resolved_trajectories_with_gate_changeplan": 265,
+   "resolved_trajectories_with_sd_warning": 33
+  },
+  "ident_k2_job_raw+sd_rae_R3": {
+   "stopped_unresolved_by": {
+    "sd": 525,
+    "gate_review": 644
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 11519,
+    "gate_review": 15091
+   },
+   "false_stops_by": {
+    "sd": 13,
+    "gate_review": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 268,
+   "resolved_trajectories_with_sd_warning": 33
+  },
+  "ident_k2_job_raw+sd_rae_R4": {
+   "stopped_unresolved_by": {
+    "sd": 486,
+    "gate_review": 646
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 10486,
+    "gate_review": 15107
+   },
+   "false_stops_by": {
+    "sd": 12,
+    "gate_review": 52
+   },
+   "resolved_trajectories_with_gate_changeplan": 268,
+   "resolved_trajectories_with_sd_warning": 33
+  },
+  "ident_k2_job_norm2": {
+   "stopped_unresolved_by": {
+    "gate_review": 670
+   },
+   "steps_after_stop_unresolved_by": {
+    "gate_review": 15453
+   },
+   "false_stops_by": {
+    "gate_review": 55
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k3_job_norm2": {
+   "stopped_unresolved_by": {
+    "gate_review": 527
+   },
+   "steps_after_stop_unresolved_by": {
+    "gate_review": 12201
+   },
+   "false_stops_by": {
+    "gate_review": 41
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_norm2+sd_all_R1": {
+   "stopped_unresolved_by": {
+    "sd": 1141,
+    "gate_review": 617
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 29822,
+    "gate_review": 14012
+   },
+   "false_stops_by": {
+    "sd": 47,
+    "gate_review": 53
+   },
+   "resolved_trajectories_with_gate_changeplan": 275,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_norm2+sd_all_R2": {
+   "stopped_unresolved_by": {
+    "sd": 959,
+    "gate_review": 647
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 25152,
+    "gate_review": 14831
+   },
+   "false_stops_by": {
+    "sd": 34,
+    "gate_review": 54
+   },
+   "resolved_trajectories_with_gate_changeplan": 278,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_norm2+sd_all_R3": {
+   "stopped_unresolved_by": {
+    "sd": 868,
+    "gate_review": 660
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 22564,
+    "gate_review": 15262
+   },
+   "false_stops_by": {
+    "sd": 26,
+    "gate_review": 55
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_norm2+sd_all_R4": {
+   "stopped_unresolved_by": {
+    "sd": 816,
+    "gate_review": 662
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 21208,
+    "gate_review": 15278
+   },
+   "false_stops_by": {
+    "sd": 24,
+    "gate_review": 55
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 47
+  },
+  "ident_k2_job_norm2+sd_rae_R1": {
+   "stopped_unresolved_by": {
+    "sd": 744,
+    "gate_review": 641
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 16848,
+    "gate_review": 14849
+   },
+   "false_stops_by": {
+    "sd": 33,
+    "gate_review": 53
+   },
+   "resolved_trajectories_with_gate_changeplan": 275,
+   "resolved_trajectories_with_sd_warning": 0
+  },
+  "ident_k2_job_norm2+sd_rae_R2": {
+   "stopped_unresolved_by": {
+    "sd": 592,
+    "gate_review": 656
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 13335,
+    "gate_review": 15141
+   },
+   "false_stops_by": {
+    "sd": 21,
+    "gate_review": 54
+   },
+   "resolved_trajectories_with_gate_changeplan": 278,
+   "resolved_trajectories_with_sd_warning": 33
+  },
+  "ident_k2_job_norm2+sd_rae_R3": {
+   "stopped_unresolved_by": {
+    "sd": 525,
+    "gate_review": 661
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 11519,
+    "gate_review": 15297
+   },
+   "false_stops_by": {
+    "sd": 13,
+    "gate_review": 55
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 33
+  },
+  "ident_k2_job_norm2+sd_rae_R4": {
+   "stopped_unresolved_by": {
+    "sd": 486,
+    "gate_review": 663
+   },
+   "steps_after_stop_unresolved_by": {
+    "sd": 10486,
+    "gate_review": 15313
+   },
+   "false_stops_by": {
+    "sd": 12,
+    "gate_review": 55
+   },
+   "resolved_trajectories_with_gate_changeplan": 281,
+   "resolved_trajectories_with_sd_warning": 33
+  }
+ },
+ "overlap": {
+  "chosen_vs_frozen_primary": {
+   "unresolved_stopped_both": 653,
+   "unresolved_stopped_only_ident_k2_job_norm2": 17,
+   "unresolved_stopped_only_frozen:ident_k2_job_raw": 0,
+   "false_stop_both": 52,
+   "false_stop_only_ident_k2_job_norm2": 3,
+   "false_stop_only_frozen:ident_k2_job_raw": 0
+  },
+  "chosen_vs_stuck_a": {
+   "unresolved_stopped_both": 171,
+   "unresolved_stopped_only_ident_k2_job_norm2": 499,
+   "unresolved_stopped_only_stuck_a": 1088,
+   "false_stop_both": 7,
+   "false_stop_only_ident_k2_job_norm2": 48,
+   "false_stop_only_stuck_a": 45
+  },
+  "frozen_primary_vs_stuck_a": {
+   "unresolved_stopped_both": 171,
+   "unresolved_stopped_only_frozen:ident_k2_job_raw": 482,
+   "unresolved_stopped_only_stuck_a": 1088,
+   "false_stop_both": 7,
+   "false_stop_only_frozen:ident_k2_job_raw": 45,
+   "false_stop_only_stuck_a": 45
+  }
+ },
+ "sd_firing_facts": {
+  "trajectories_with_firing_all": {
+   "resolved": 52,
+   "unresolved": 1259
+  },
+  "trajectories_with_firing_rae": {
+   "resolved": 33,
+   "unresolved": 766
+  }
+ },
+ "norm2_facts": {
+  "merged_reruns_resolved": 39,
+  "merged_reruns_unresolved": 115,
+  "trajectories_with_merge": {
+   "resolved": 15,
+   "unresolved": 56
+  },
+  "stop_differs_from_frozen_primary": {
+   "resolved": 4,
+   "unresolved": 22
+  },
+  "examples": "left out of the published copy: six exception lines quoted from dataset runs"
+ },
+ "checks": {
+  "frozen_gate_json_rows_equal": {
+   "frozen:ident_k2_job_raw": {},
+   "stuck_a": {},
+   "all_equal": true
+  },
+  "dev_input_sha256_equals_frozen_gate_json": true,
+  "controller2_primary_equals_frozen": {
+   "trajectories_differing": 0,
+   "n": 9979
+  },
+  "sd_first_firing_equals_frozen_first_stop": {
+   "trajectories_differing": 0,
+   "n": 9979
+  },
+  "stop_equals_min_gate_and_Rth_firing": {
+   "mismatches": 0,
+   "pairs": 179622
+  },
+  "standalone_equals_shared_reader": {
+   "trajectories": 975,
+   "pairs": 17550,
+   "mismatches": 0,
+   "seed": 20261217,
+   "sample_rate": 0.1
+  },
+  "prefix_causality": {
+   "trajectories": 30,
+   "cuts": 540,
+   "mismatches": 0,
+   "seed": 20261218
+  }
+ },
+ "code_sha256": {
+  "2b/src/controller2.py": "90fd7604091142845ca18ac3a199a84caaee81cb5f493e47d363f333cd8ec3e7",
+  "2b/src/improve.py": "a3445f6df5f8e48e79a32a8c074965d5481019728ef1b5b69ba2bb45d354911d",
+  "2/src/gate.py (frozen, read-only)": "6ef81a48c8befaba93d406fd8bbeacfd2370dd56809a7f81661554fba83960dc",
+  "2/src/parse.py (frozen, read-only)": "4c24e4d031cfa64c647fbe4baafbb26b5873eacf9192871c3ec3c76ee110da53",
+  "2/src/metric.py (frozen, read-only)": "a252a6b4cc18762d1909f7b9d820d5768ab9814d1339449fbc813a9bf4ef22fe"
+ },
+ "seconds_pass": 59.1
+}

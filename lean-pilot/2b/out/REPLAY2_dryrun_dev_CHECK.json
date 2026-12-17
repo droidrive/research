@@ -1,0 +1,141 @@
+{
+ "created": "2026-12-17T17:49:38+09:00",
+ "version": "replay2-2026-12-17",
+ "dry_run_dir": "work/replay2/dryrun/20261217T173803",
+ "freeze": {
+  "path": "work/replay2/dryrun/20261217T173803/FREEZE2.json",
+  "sha256": "87ae45d2a697630890778fc93505d556c96249cfd9e5ae8e16851c13edd0d4ad"
+ },
+ "frozen_rows_swe_dev_vs_part1_REPLAY_dryrun_dev": {
+  "reference": "../2/out/REPLAY_dryrun_dev.json",
+  "reference_sha256": "c361d386360663cdfe8e53fe367ce65ec326cc95cef6fd463807d66e2587c75b",
+  "compared": [
+   "rows_order",
+   "table (n, denominators, every key of the 6 rows)",
+   "summary",
+   "allowance",
+   "twoE",
+   "versions",
+   "input sha256 and rows",
+   "operating points",
+   "decided_by",
+   "lean_check ['decided_by', 'gate_lean_sha256', 'calls', 'mismatches', 'errors', 'returncode', 'input_calls', 'output_lines', 'after_stop', 'lean_actions', 'n_problems', 'python_calls', 'trajectories_differing', 'table_equal_python', 'all_equal']",
+   "python_path rows"
+  ],
+  "equal": true,
+  "differences": [],
+  "n_differences": 0
+ },
+ "improved_row_swe_dev_vs_IMPROVE_OPERATING_POINT": {
+  "reference": "out/IMPROVE_OPERATING_POINT.json selected.dev",
+  "keys": [
+   "E_M1",
+   "E_M1_share",
+   "E_M2",
+   "E_M2_share",
+   "E_M1+M2",
+   "E_M1+M2_share",
+   "stopped_unresolved",
+   "stopped_resolved",
+   "false_stops",
+   "false_stop_rate",
+   "success_rate_drop_all_trajectories",
+   "steps_after_stop_unresolved",
+   "chars_after_stop_unresolved",
+   "tokens_est_after_stop_unresolved",
+   "changeplan_resolved_trajectories",
+   "changeplan_resolved_rate",
+   "changeplan_resolved_total",
+   "changeplan_unresolved_trajectories",
+   "changeplan_unresolved_total",
+   "stalls_before_stop",
+   "explore_resolved_total",
+   "explore_unresolved_total"
+  ],
+  "equal": true,
+  "differences": {}
+ },
+ "frozen_lean_oh_dev_vs_OH_LEAN_CHECK": {
+  "reference": "out/OH_LEAN_CHECK.json",
+  "keys": [
+   "decided_by",
+   "calls",
+   "input_calls",
+   "output_lines",
+   "errors",
+   "n_problems",
+   "python_calls",
+   "mismatches",
+   "trajectories_differing",
+   "lean_actions",
+   "returncode"
+  ],
+  "equal": true,
+  "differences": []
+ },
+ "second_run_of_a_set_refused": true,
+ "log_lines": [
+  {
+   "time": "2026-12-17T17:38:19+09:00",
+   "set": "dryrun_dev_swe",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "start",
+   "freeze_sha256": "87ae45d2a697630890778fc93505d556c96249cfd9e5ae8e16851c13edd0d4ad"
+  },
+  {
+   "time": "2026-12-17T17:39:23+09:00",
+   "set": "dryrun_dev_swe",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "done",
+   "freeze_sha256": "87ae45d2a697630890778fc93505d556c96249cfd9e5ae8e16851c13edd0d4ad",
+   "out_json": "<release>/2b/out/REPLAY2_dryrun_dev_swe.json",
+   "rows_read": 9979
+  },
+  {
+   "time": "2026-12-17T17:39:39+09:00",
+   "set": "dryrun_dev_oh",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "start",
+   "freeze_sha256": "87ae45d2a697630890778fc93505d556c96249cfd9e5ae8e16851c13edd0d4ad"
+  },
+  {
+   "time": "2026-12-17T17:49:38+09:00",
+   "set": "dryrun_dev_oh",
+   "config": {
+    "primary": "ident_k2_job_raw",
+    "secondary": "gate_k6_job_raw",
+    "improved": "ident_k2_job_norm2"
+   },
+   "status": "done",
+   "freeze_sha256": "87ae45d2a697630890778fc93505d556c96249cfd9e5ae8e16851c13edd0d4ad",
+   "out_json": "<release>/2b/out/REPLAY2_dryrun_dev_oh.json",
+   "rows_read": 13418
+  }
+ ],
+ "timing": {
+  "dryrun_dev_swe": {
+   "seconds_parse_and_write": 40.9,
+   "seconds_lean_ident_k2_job_raw": 6.1,
+   "seconds_lean_gate_k6_job_raw": 5.52,
+   "seconds_lean_ident_k2_job_norm2": 8.83
+  },
+  "dryrun_dev_oh": {
+   "seconds_parse_and_write": 571.88,
+   "seconds_lean_ident_k2_job_raw": 6.53,
+   "seconds_lean_gate_k6_job_raw": 6.41,
+   "seconds_lean_ident_k2_job_norm2": 9.85
+  }
+ }
+}
