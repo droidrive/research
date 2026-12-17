@@ -1,0 +1,10 @@
+{"train_targets": 190811, "val_targets": 0, "params": 94016, "cfg": {"arch": "transformer", "d_model": 64, "n_layers": 2, "n_heads": 4, "d_ff": 128, "hidden": 192, "dropout": 0.1, "head": "hist", "feat": "v3", "oref": "ref"}, "steps_per_epoch": 373}
+{"epoch": 1, "train_pinball": 4.402209664797335, "minutes": 2.481453037261963}
+{"epoch": 2, "train_pinball": 3.9628304150404943, "minutes": 4.8495253364245094}
+{"epoch": 3, "train_pinball": 3.860021524071374, "minutes": 7.388203664620717}
+{"epoch": 4, "train_pinball": 3.7979499859081196, "minutes": 9.912576150894164}
+{"epoch": 5, "train_pinball": 3.763081644559354, "minutes": 12.481684545675913}
+{"epoch": 6, "train_pinball": 3.7375698716007673, "minutes": 14.972869038581848}
+{"epoch": 7, "train_pinball": 3.7226805539936545, "minutes": 17.50627332131068}
+{"epoch": 8, "train_pinball": 3.706056205580765, "minutes": 20.065787502129872}
+{"done": true, "best_epoch": 8}

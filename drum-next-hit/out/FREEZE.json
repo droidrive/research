@@ -1,0 +1,79 @@
+{
+ "created": "2026-12-17T18:44:18+09:00",
+ "by": "c-test (independent test runner; did not build the method)",
+ "spec": "research/ideas/PUSH2-2026-12-17.md sections A and D; research/ideas/PUSH-2026-12-17.md section 7",
+ "files": {
+  "research/ideas/5/src/events.py": "d0dbff74972c41c0eee42fcfd980f62af990b370a8a4b33d6012829ff33ecb71",
+  "research/ideas/5/src/split.py": "4044178e60f6ee65667bc9ff21f73b6f655bc18e44033066106cd5dcbf446fb5",
+  "research/ideas/5/src/baselines.py": "fe1769e1ac2c8f1b2b4bc5a029dca233c6fadc85cb893467a1fa8d87a5aca1da",
+  "research/ideas/5/out/baseline_params.json": "90f934bf58bb493f8271fdebd569a7ab30ac6a325470d99e5143e1c62ffd74dc",
+  "research/ideas/5/src/seqmodel.py": "1bac62175d64125e8eecca42557e56ca0c815e10414f358df03a8eb0a42d4b38",
+  "research/ideas/5/src/predict.py": "5b943379dcd2466a7a3794219d5a091110a8927457941305b9352abd43b58b4b",
+  "research/ideas/5/out/model/weights.pt": "09d97243727325198e6b0eb5c9709ad97509ccb2a7a206d83819c078c6258382",
+  "research/ideas/5/out/model/recipe.json": "eb41707dc2c57419298fa69c0298d7e8c9d8cd5aa10964fc5ee84dd4ec0f002a",
+  "research/ideas/5/src/gate.py": "62d5e8c5ade85c4b0764de591c19344cb007ae02908ac646a83ce47f2f7808c1",
+  "research/ideas/5/out/GATE.json": "28fa9fb2002ea077fcfe5b3e4efba3325d957e7dcf58fa2e3f3fd3b9a846ab12",
+  "research/ideas/5/src/score.py": "b49a80a595ea3deb611b09b78cfdbac35ba81403070cc64cf6273a5c20f16145",
+  "research/ideas/5/src/report_baselines.py": "1e12ceefdefeec864f253d8b8f04bfc622a7e6ed7a6e56ad5ea9e12d48a13c63",
+  "research/ideas/5/src/train_model.py": "1fa8772b2aed776ad7ffd71d0a518afc4198e17edf4a842fe0a2753be856ae70",
+  "research/ideas/5/data/dev/events.jsonl": "c0ddec994cd7e89afcfb2edecd5f61f381465fee1f0ae96652eae5f5aeedaf63"
+ },
+ "files_note": "c-audit list (must + recommended), hashes identical to work/c-audit/FREEZE_candidate.json",
+ "sealed_test": {
+  "path": "<vault>/sealed/events_test.jsonl",
+  "sha256": "d6151971b38a76e9f40dda91361d17347d47c309f396731f501caddffa7dafe2",
+  "targets": 131073,
+  "performances": 509
+ },
+ "prechecks": {
+  "script": "research/ideas/5/work/c-test/precheck.py",
+  "result": "research/ideas/5/work/c-test/precheck.json",
+  "ok": true,
+  "n_checks": 19,
+  "dev_drummers": [
+   "drummer1",
+   "drummer10",
+   "drummer2",
+   "drummer4",
+   "drummer8",
+   "drummer9"
+  ],
+  "test_drummers": [
+   "drummer3",
+   "drummer5",
+   "drummer6",
+   "drummer7"
+  ],
+  "model_train_drummers": [
+   "drummer1",
+   "drummer10",
+   "drummer2",
+   "drummer4",
+   "drummer8",
+   "drummer9"
+  ],
+  "test_runs_log_before": "absent (no earlier run)"
+ },
+ "decisions_before_test": {
+  "point_primary": "mode:30 (recipe.json point = mode:30; predict.py default) -> row 'ours'",
+  "point_secondary": "q50 (predict.py --point q50; spec D 18:30) -> row 'ours_q50' (not in the bootstrap)",
+  "gate_primary": "GATE.json 'ours': rel_spread = (q90-q10)/(q50-t[j-1]) <= 1.2444447568193722 (the specified form) on the 'ours' rows -> row 'ours_gated'. GATE.json says the alternative is frozen only if the commander picks it before the test; no such pick was given, so the specified form is primary.",
+  "gate_secondary": "GATE.json 'alternative_abs_width': q90-q10 <= 0.18382889260209367 s -> row 'ours_gated_abs'. Reported for information only, threshold fixed on dev before the test; it is not the primary and cannot be promoted after the test.",
+  "comparator_gate": "GATE.json 'comparator': periodic, var of the last 32 intervals <= 0.009322237095058514 -> row 'periodic_gated'",
+  "comparators": "last,ma,linear,kalman,periodic (passed explicitly to score.py --comparators, so that ours_q50 and the gated rows never enter the bootstrap or the per-drummer best)",
+  "predict_threads": "predict.py --threads 1 (as the dev cross-fit; the drummer4 smoke file was reproduced byte for byte with 1 thread before the freeze)"
+ },
+ "readouts_fixed_before_test": {
+  "minimum": "a comparison table on the unseen test drummers (score.py completes once)",
+  "target": "score.py pass_line on row 'ours' (mode:30) against the 5 comparators: point relative reduction of the median >= 20% vs the best comparator; lower bound of the 95% interval of the difference (best - ours, ms; performance bootstrap, 10,000, best comparator per resample) > 0; every test drummer: ours median < best comparator median of that drummer (strict reading), also shown against the overall best comparator. All three must hold.",
+  "upside": "primary gate rows: 'ours_gated' vs 'periodic_gated' (both at the frozen 80% dev fire rate): early share on score.py's 'around' subset (pause or post-pause) lower, AND miss share on all targets not higher. Also shown, not a pass condition: the same against the always-firing rows 'ours' and 'periodic' (at an 80% fire rate the waits alone add about 20 points of miss, so 'miss not higher than always firing' is not reachable by design; c-gate noted this on dev). No interval is computed for the gate shares (score.py has none)."
+ },
+ "commands": [
+  "nice -n 19 research/ideas/.venv/bin/python -B research/ideas/5/src/baselines.py predict --events <sealed> --params research/ideas/5/out/baseline_params.json --out-dir research/ideas/5/out/test --tag test",
+  "cd research/ideas/5 && nice -n 19 python3 -B src/predict.py --model out/model --events <sealed> --out out/test/pred_test_ours.jsonl --threads 1",
+  "cd research/ideas/5 && nice -n 19 python3 -B src/predict.py --model out/model --events <sealed> --out out/test/pred_test_ours_q50.jsonl --threads 1 --point q50",
+  "gate.py apply --method ours / ours_abs_width / comparator (GATE.json apply_on_test)",
+  "score.py --side test --freeze research/ideas/5/out/FREEZE.json --pred ... --ours ours --comparators last,ma,linear,kalman,periodic --out-json research/ideas/5/out/test/SCORE.json --out-md research/ideas/5/out/test/SCORE.md"
+ ],
+ "runner": "research/ideas/5/work/c-test/run_test.sh"
+}

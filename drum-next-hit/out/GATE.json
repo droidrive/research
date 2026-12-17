@@ -1,0 +1,75 @@
+{
+ "agent": "c-gate",
+ "created": "2026-12-17T18:30:07+09:00",
+ "spec": "research/ideas/PUSH2-2026-12-17.md section A (wait judgment); task c-gate",
+ "ours": {
+  "spread": "rel_spread = (q90 - q10) / (q50 - t[j-1]); q10/q50/q90 = the row's quantiles of the time of event j",
+  "fire_if": "rel_spread <= threshold",
+  "threshold": 1.2444447568193722,
+  "dev_fire_rate": 0.800001048157601,
+  "fire_target": 0.8,
+  "fired_time": "the row's pred_time (predict.py --point; the gate does not change it)",
+  "chosen_on": "dev, drummer-grouped cross-fit predictions (out-of-sample per drummer)"
+ },
+ "alternative_abs_width": {
+  "status": "NOT the specified form; frozen only if the commander picks it before the test",
+  "spread": "width = q90 - q10 (seconds); q10/q90 = the row's quantiles of the time of event j",
+  "fire_if": "width <= threshold",
+  "threshold": 0.18382889260209367,
+  "dev_fire_rate": 0.800001048157601,
+  "why": "early/miss use an absolute 30 ms line, so the absolute width tracks the risk of a >= 30 ms error"
+ },
+ "thresholds_by_fire_rate_dev": {
+  "note": "informational; only the 80% values above are frozen unless the commander picks another row",
+  "rel_spread": {
+   "0.95": 2.491550972901522,
+   "0.90": 1.6731309936010146,
+   "0.85": 1.4066848655655044,
+   "0.80": 1.2444447568193722,
+   "0.70": 1.066161042266426,
+   "0.60": 0.9634724916929022
+  },
+  "abs_width_s": {
+   "0.95": 0.2868817906947996,
+   "0.90": 0.2342273996649311,
+   "0.85": 0.2039859750614994,
+   "0.80": 0.18382889260209367,
+   "0.70": 0.15620235956611594,
+   "0.60": 0.13241883640529295
+  }
+ },
+ "calibration": {
+  "cover_q10_q90_dev": 0.7966364622584652,
+  "scale_fit": 1.0056245408323887,
+  "scale_needed": false,
+  "scale_frozen": 1.0,
+  "rule": "scale q10/q90 about q50 by s only if |cover - 0.8| > 0.01; the gate is invariant to s (s multiplies rel_spread and its threshold alike)"
+ },
+ "comparator": {
+  "name": "periodic",
+  "proxy": "var",
+  "k": 32,
+  "spread": "var = population variance of the last k observed intervals d[j-k..j-1]",
+  "fire_if": "proxy <= threshold",
+  "threshold": 0.009322237095058514,
+  "dev_fire_rate": 0.800001048157601,
+  "chosen_by": "lowest early-fire share on pause5 at the 80% fire rate (ties: lower miss), over kinds ['var', 'cv2'] x k [4, 8, 16, 32, 64]"
+ },
+ "pause5": "targets whose actual interval is >= the 95th percentile of the target intervals of the same performance",
+ "inputs": {
+  "research/ideas/5/data/dev/events.jsonl": "c0ddec994cd7e89afcfb2edecd5f61f381465fee1f0ae96652eae5f5aeedaf63",
+  "research/ideas/5/work/crossfit/pred_dev_crossfit_mode30.jsonl": "92684c2a16c78958b350fb0453ea16adb5417f1b5608fed715d6bcc069dd02b1",
+  "research/ideas/5/work/crossfit/pred_dev_crossfit_q50.jsonl": "d5bfebfe9a35e0b59c3c8407a73eafea197f51410e77f3d197db0a485f24f8fe",
+  "research/ideas/5/out/pred_dev_periodic.jsonl": "bb0ad66c595580de65af94b74942955849879a5c5fb8f7d1d526ac2b0009e754"
+ },
+ "code": {
+  "research/ideas/5/src/gate.py": "62d5e8c5ade85c4b0764de591c19344cb007ae02908ac646a83ce47f2f7808c1",
+  "research/ideas/5/src/score.py": "b49a80a595ea3deb611b09b78cfdbac35ba81403070cc64cf6273a5c20f16145"
+ },
+ "apply_on_test": [
+  "python -B research/ideas/5/src/gate.py apply --gate research/ideas/5/out/GATE.json --events <test events.jsonl> --pred <ours test pred.jsonl> --method ours --out <ours gated.jsonl>",
+  "python -B research/ideas/5/src/gate.py apply --gate research/ideas/5/out/GATE.json --events <test events.jsonl> --pred <periodic test pred.jsonl> --method comparator --out <periodic gated.jsonl>",
+  "(only if the commander picks the alternative) the same with --method ours_abs_width",
+  "score.py: pass the gated files under new names and keep --comparators last,ma,linear,kalman,periodic so that the gated rows do not enter the bootstrap"
+ ]
+}

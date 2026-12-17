@@ -1,0 +1,337 @@
+{
+ "about": "Synthetic, made by examples/make_synthetic.py (seed 5). Not from the Groove MIDI Dataset. Four bars of a rock beat at 100 bpm with random timing errors (sd 7 ms). 'events' = the hits so far; 'next_hit' = the hit that really comes next. The model reads only 'events' (no tempo, no metadata).",
+ "events": [
+  {
+   "t": 0.041748,
+   "vel_sum": 214,
+   "vel_max": 116,
+   "n": 2,
+   "classes": [
+    "kick",
+    "crash"
+   ]
+  },
+  {
+   "t": 0.341963,
+   "vel_sum": 69,
+   "vel_max": 69,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 0.65086,
+   "vel_sum": 186,
+   "vel_max": 106,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 0.944772,
+   "vel_sum": 63,
+   "vel_max": 63,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 1.240234,
+   "vel_sum": 192,
+   "vel_max": 106,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 1.560168,
+   "vel_sum": 63,
+   "vel_max": 63,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 1.848983,
+   "vel_sum": 193,
+   "vel_max": 110,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 2.14949,
+   "vel_sum": 66,
+   "vel_max": 66,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 2.455825,
+   "vel_sum": 186,
+   "vel_max": 100,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 2.762811,
+   "vel_sum": 74,
+   "vel_max": 74,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 3.051117,
+   "vel_sum": 200,
+   "vel_max": 111,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 3.34634,
+   "vel_sum": 64,
+   "vel_max": 64,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 3.512642,
+   "vel_sum": 84,
+   "vel_max": 84,
+   "n": 1,
+   "classes": [
+    "kick"
+   ]
+  },
+  {
+   "t": 3.663848,
+   "vel_sum": 193,
+   "vel_max": 110,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 3.954282,
+   "vel_sum": 64,
+   "vel_max": 64,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 4.269434,
+   "vel_sum": 193,
+   "vel_max": 109,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 4.55846,
+   "vel_sum": 72,
+   "vel_max": 72,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 4.847911,
+   "vel_sum": 191,
+   "vel_max": 101,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 5.157665,
+   "vel_sum": 65,
+   "vel_max": 65,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 5.466742,
+   "vel_sum": 194,
+   "vel_max": 108,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 5.757181,
+   "vel_sum": 64,
+   "vel_max": 64,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 6.050979,
+   "vel_sum": 183,
+   "vel_max": 99,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 6.34365,
+   "vel_sum": 71,
+   "vel_max": 71,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 6.661239,
+   "vel_sum": 193,
+   "vel_max": 113,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 6.947219,
+   "vel_sum": 66,
+   "vel_max": 66,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 7.244284,
+   "vel_sum": 187,
+   "vel_max": 102,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 7.543946,
+   "vel_sum": 69,
+   "vel_max": 69,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 7.850736,
+   "vel_sum": 202,
+   "vel_max": 115,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 8.152411,
+   "vel_sum": 62,
+   "vel_max": 62,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 8.304816,
+   "vel_sum": 95,
+   "vel_max": 95,
+   "n": 1,
+   "classes": [
+    "kick"
+   ]
+  },
+  {
+   "t": 8.44554,
+   "vel_sum": 198,
+   "vel_max": 110,
+   "n": 2,
+   "classes": [
+    "kick",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 8.755556,
+   "vel_sum": 68,
+   "vel_max": 68,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 9.043864,
+   "vel_sum": 191,
+   "vel_max": 111,
+   "n": 2,
+   "classes": [
+    "snare",
+    "hh_closed"
+   ]
+  },
+  {
+   "t": 9.356857,
+   "vel_sum": 62,
+   "vel_max": 62,
+   "n": 1,
+   "classes": [
+    "hh_closed"
+   ]
+  }
+ ],
+ "next_hit": {
+  "t": 9.647433,
+  "vel_sum": 221,
+  "vel_max": 111,
+  "n": 2,
+  "classes": [
+   "kick",
+   "crash"
+  ]
+ }
+}

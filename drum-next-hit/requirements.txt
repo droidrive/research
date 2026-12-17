@@ -1,0 +1,6 @@
+# nexthit.py, the example, the test, training and prediction (CPU is enough).
+# The published results were made with torch 2.4.1+cpu and numpy 2.4.6.
+torch
+numpy
+# Only for turning the Groove MIDI files into hit lists (src/events.py, src/split.py); mido 1.3.3 was used.
+mido

@@ -7,5 +7,6 @@ Droidrive research results, each with runnable Python code and measured results:
 | MiniLM long-document index | Search several parts of each document using a compact 4-bit index on disk. | Found the source article in the top ten for 670 of 800 English MLDR questions, up from 571 with a first-window FP32 index. | [Long-document index](minilm-long-index/) |
 | MiniLM Python API reranker | Rerank eight candidate descriptions by grouping similarly sized inputs for CPU inference. | Median reranking time fell from 320 ms to 173 ms on one AVX2 CPU thread. | [Python API reranker](minilm-python-rerank/) |
 | Lean Pilot | Stop an AI coding agent that keeps re-running the same failing check; the stop decisions come from gates proved in Lean 4. | On 10,031 held-out SWE-agent runs it stopped 3,802 repeated failures, 3.28 times as many as OpenHands' StuckDetector (1,160), with 37 false stops against 44. | [Lean Pilot](lean-pilot/) |
+| Drum next-hit model | A 94,016-parameter model, released in this folder, that predicts when a drummer's next hit will come from the hits played so far. | On 4 drummers not used for training, the median timing error was 18.6 ms, 27.9% lower than repeating the last bar (25.8 ms). | [Drum next-hit model](drum-next-hit/) |
 
 Unless a folder has its own LICENSE file, everything here is released under the [MIT License](LICENSE).

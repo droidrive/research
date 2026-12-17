@@ -1,0 +1,94 @@
+{
+ "cfg": {
+  "arch": "transformer",
+  "d_model": 64,
+  "n_layers": 2,
+  "n_heads": 4,
+  "d_ff": 128,
+  "hidden": 192,
+  "dropout": 0.1,
+  "head": "hist",
+  "feat": "v3",
+  "oref": "ref"
+ },
+ "params": 94016,
+ "seed": 20261217,
+ "lr": 0.001,
+ "wd": 0.01,
+ "batch": 256,
+ "schedule_epochs": 8,
+ "stop_epoch": 8,
+ "subsample": 0.5,
+ "warmup_steps": 93,
+ "lr_schedule": "linear warmup, cosine to 2%",
+ "loss": "soft cross-entropy over 256 bins of log(next interval s) - ref, sigma 1.00 bins",
+ "box_ms": [
+  0.0,
+  10.0,
+  20.0,
+  30.0
+ ],
+ "aug_tempo": 0.15,
+ "aug_vel": 0.2,
+ "optimizer": "AdamW",
+ "grad_clip": 1.0,
+ "threads": 1,
+ "torch": "2.4.1+cpu",
+ "window": 64,
+ "first_target": 8,
+ "ref_last": 16,
+ "train_drummers": [
+  "drummer1",
+  "drummer10",
+  "drummer2",
+  "drummer4",
+  "drummer8",
+  "drummer9"
+ ],
+ "val_drummers": [],
+ "train_targets": 190811,
+ "data": {
+  "path": "data/dev/events.jsonl",
+  "sha256": "c0ddec994cd7e89afcfb2edecd5f61f381465fee1f0ae96652eae5f5aeedaf63"
+ },
+ "best_epoch": 8,
+ "best": {
+  "epoch": 8,
+  "train_pinball": 3.706056205580765,
+  "minutes": 20.065787502129872
+ },
+ "select": "best",
+ "point": "mode:30",
+ "command": "src/train_model.py --val-drummers none --arch transformer --d-model 64 --n-layers 2 --n-heads 4 --d-ff 128 --dropout 0.1 --batch 256 --lr 1e-3 --epochs 8 --subsample 0.5 --threads 1 --head hist --feat v3 --aug-tempo 0.15 --aug-vel 0.2 --point mode:30 --save-epochs --out work/final_v3",
+ "provenance": {
+  "note": "Final model: trained on all 6 dev drummers with the recipe chosen on the drummer-grouped validation split (train drummer1+drummer8, validate drummer2/9/10/4; run work/runs/t64v3, best epoch 8 = last epoch of the 8-epoch schedule). 'select' is irrelevant here (no validation: the weights are the epoch-8 weights). The loss field named train_pinball in history.json is the soft cross-entropy of the histogram head.",
+  "validation_run": "work/runs/t64v3 (recipe.json, history.json, log.txt)",
+  "point_rule": "mode:30 = the interval whose +-30 ms neighbourhood (nested boxes 30/15/7.5/3.75 ms) holds the most predicted probability; fixed before the decode sweep. q50 is also written by predict.py (--point q50 makes it the point prediction).",
+  "weights_sha256": "09d97243727325198e6b0eb5c9709ad97509ccb2a7a206d83819c078c6258382",
+  "code_sha256": {
+   "src/seqmodel.py": "1bac62175d64125e8eecca42557e56ca0c815e10414f358df03a8eb0a42d4b38",
+   "src/train_model.py": "1fa8772b2aed776ad7ffd71d0a518afc4198e17edf4a842fe0a2753be856ae70",
+   "src/predict.py": "5b943379dcd2466a7a3794219d5a091110a8927457941305b9352abd43b58b4b"
+  },
+  "reproduce": "cd research/ideas/5 && nice -n 19 python3 -B src/train_model.py --val-drummers none --arch transformer --d-model 64 --n-layers 2 --n-heads 4 --d-ff 128 --dropout 0.1 --batch 256 --lr 1e-3 --epochs 8 --subsample 0.5 --threads 1 --head hist --feat v3 --aug-tempo 0.15 --aug-vel 0.2 --point mode:30 --out <dir>   (system python3, torch 2.4.1+cpu, 1 thread, seed 20261217)",
+  "code_note": "hashes of the code as of 18:20 JST. Changes after the final training (17:14) only add options that do not touch the no-validation training path (--eval-every, --select, --save-epochs) and ensemble support in prediction (recipe 'members'; absent = this single model). work/crossfit/f3/pred.jsonl (written before the ensemble edit) and a rerun after it are byte-identical.",
+  "checks": {
+   "causality_test": "work/causality_test.py: 15,641 checks, 0 differences (future events altered; event j-65 altered in time/velocity/class)",
+   "seed_spread_validation": {
+    "seed 20261217": {
+     "mode:30": 16.54,
+     "q50": 18.46
+    },
+    "seed 20261218": {
+     "mode:30": 16.8,
+     "q50": 18.34
+    },
+    "2-seed ensemble (not adopted)": {
+     "mode:30": 16.44,
+     "q50": 18.29
+    }
+   },
+   "dev_crossfit_score": "out/model/dev_crossfit_score_mode30.md, out/model/dev_crossfit_score_q50.md"
+  }
+ }
+}
