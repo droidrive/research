@@ -1,0 +1,360 @@
+{
+ "revisions": {
+  "miracl/miracl": "5be20db9509754dadad47689368639fcec739c00",
+  "miracl/miracl-corpus": "d921ec7e349ce0d28daf30b2da9da5ee698bef0d",
+  "BAAI/bge-small-en-v1.5": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+  "Qdrant/bge-small-en-v1.5-onnx-Q": "aa8f8b060edb00e03bfdd08813a2949946c8ba55"
+ },
+ "models": {
+  "teacher/onnx/model.onnx": {
+   "bytes": 133093490,
+   "sha256": "828e1496d7fabb79cfa4dcd84fa38625c0d3d21da474a00f08db0f559940cf35"
+  },
+  "qdrant/bge/model_optimized.onnx": {
+   "bytes": 66465124,
+   "sha256": "51f1bd0addd6e859e42c2c8021a5e5461385bb676a649f4b269aa445449f2431"
+  },
+  "qdrant/bge/config.json": {
+   "bytes": 706,
+   "sha256": "13582bcf2effc85b7bf3d3f5532e686bc1c9ce86bb009d10f0ec33cbe92299dd"
+  },
+  "qdrant/bge/tokenizer_config.json": {
+   "bytes": 1242,
+   "sha256": "0b29c7bfc889e53b36d9dd3e686dd4300f6525110eaa98c76a5dafceb2029f53"
+  },
+  "qdrant/bge/tokenizer.json": {
+   "bytes": 711396,
+   "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  "qdrant/bge/vocab.txt": {
+   "bytes": 231508,
+   "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "qdrant/bge/special_tokens_map.json": {
+   "bytes": 695,
+   "sha256": "5d5b662e421ea9fac075174bb0688ee0d9431699900b90662acd44b2a350503a"
+  },
+  "qdrant/bge/ort_config.json": {
+   "bytes": 1272,
+   "sha256": "99881c45e073696289224931dd48694398bc6bcd1fe7cb7018bca1e0cc00e1fc"
+  },
+  "student/model.onnx": {
+   "bytes": 90380464,
+   "sha256": "c04e36d31867d06ea19c52c7ac67cb891e90ab866ec9fd3c291ee725c0177d25"
+  },
+  "student/config.json": {
+   "bytes": 742,
+   "sha256": "ee824ab64a276c22fab57e449662970f52f18fd163d55e9c81d072f56ac5f1fa"
+  },
+  "student/tokenizer_config.json": {
+   "bytes": 366,
+   "sha256": "9261e7d79b44c8195c1cada2b453e55b00aeb81e907a6664974b4d7776172ab3"
+  },
+  "student/tokenizer.json": {
+   "bytes": 711396,
+   "sha256": "d241a60d5e8f04cc1b2b3e9ef7a4921b27bf526d9f6050ab90f9267a1f9e5c66"
+  },
+  "student/vocab.txt": {
+   "bytes": 231508,
+   "sha256": "07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3"
+  },
+  "student/special_tokens_map.json": {
+   "bytes": 125,
+   "sha256": "b6d346be366a7d1d48332dbc9fdf3bf8960b5d879522b7799ddba59e76237ee3"
+  }
+ },
+ "exclusion_topics": {
+  "miracl/miracl-v1.0-en/topics/topics.miracl-v1.0-en-train.tsv": {
+   "bytes": 128428,
+   "sha256": "bf468c592e1e72ac447705b1bebac4bab2a4923ac997f69f5b125992a72a8ce9"
+  }
+ },
+ "training_tables": {
+  "output/internal/query-hashes.tsv": {
+   "bytes": 1365130,
+   "sha256": "e2bf7b47be04cacc32c094dee5f195e2309317f8febac60d8cb8b0547afebb3b"
+  },
+  "output/internal/span-hashes.tsv": {
+   "bytes": 14507081,
+   "sha256": "b6de01933ab55fe1b98da5ca3534c21f8652e246e056c33738bd61eefd071bc6"
+  },
+  "output/internal/span-sources.tsv": {
+   "bytes": 645769,
+   "sha256": "82dd43333effeb850ef3b5c6b58542511a4c3f389ffce298fcae1a70563dd675"
+  }
+ },
+ "data": {
+  "miracl/miracl-v1.0-en/topics/topics.miracl-v1.0-en-dev.tsv": {
+   "bytes": 36782,
+   "sha256": "25d9e6d17656674fd7aa3b67ee912c71545e664a842b147bfc17e9ff391db3da"
+  },
+  "miracl/miracl-v1.0-en/qrels/qrels.miracl-v1.0-en-dev.tsv": {
+   "bytes": 167817,
+   "sha256": "a0af836c300e85088c4d73449492e2378280f967cac032853c9e11f3bc8a8d81"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-0.jsonl.gz": {
+   "bytes": 98856369,
+   "sha256": "f437e7f1a3c8e62a3d8dc7cc510db9b8ae40f6d088912324ab732f2bf51293f0"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-1.jsonl.gz": {
+   "bytes": 97338482,
+   "sha256": "26e2dce51e95e116ffd26bf4c9a028853d2a4cca8378ca35592dc36c228436dc"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-2.jsonl.gz": {
+   "bytes": 64571457,
+   "sha256": "6fdbd1eaa6605b07435edbac2ce35ee9b2dbf0b5d838049b13ef735bbe76fd86"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-3.jsonl.gz": {
+   "bytes": 79988237,
+   "sha256": "314d101626058609268c42c4cfb805972eb8aac67d63670383763eef4351c920"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-4.jsonl.gz": {
+   "bytes": 91846360,
+   "sha256": "470d936bd978b84a042647711a689850e48b39b8ca3ed8537b506aa3dfbc6811"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-5.jsonl.gz": {
+   "bytes": 91542927,
+   "sha256": "aa4a520a843969a7ad73100967e4f228b8811db3f09cea4bc34bdf38aa4588e3"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-6.jsonl.gz": {
+   "bytes": 88919126,
+   "sha256": "e11ff2879ee60599fbe12cd7eb7ac83414db282ec63e7125ca0504788c184cd2"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-7.jsonl.gz": {
+   "bytes": 88149943,
+   "sha256": "80a91a7b5c53253fbe1646da3b064e33ec845d9d21760d0b071b57150ce0343e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-8.jsonl.gz": {
+   "bytes": 87557556,
+   "sha256": "324087c58fe99390a5b3365cbe562ea1ba83ce67757383c57c8ec740f6923f4c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-9.jsonl.gz": {
+   "bytes": 86565246,
+   "sha256": "ff98a5dcfc84b3093c5c674160f478104b3ef78d534db9681d45d3e2d2d218d8"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-10.jsonl.gz": {
+   "bytes": 85787457,
+   "sha256": "64fa76e090cec2d663766e4fa47dea4309c1d7b934b1a9a50d23d031e4808ea3"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-11.jsonl.gz": {
+   "bytes": 85858461,
+   "sha256": "c33bb56e54e1cf86f78eaa09905f6c0e3a957376067386763ab95f2798533e85"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-12.jsonl.gz": {
+   "bytes": 85089158,
+   "sha256": "1f2c64c9ac3c30c3bebdfa85309356bdfc484baa0fba9e01f25a20dac4bd7e58"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-13.jsonl.gz": {
+   "bytes": 82769410,
+   "sha256": "4001f73aa2ba49222716041529bf87cd4bb8e9dfd2e61aa7a2ca6149ec6099ba"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-14.jsonl.gz": {
+   "bytes": 83032778,
+   "sha256": "dbc9d8fd5db6af9d170192029a04ae426aa8474461fcb63d1c98cdba9a0a031f"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-15.jsonl.gz": {
+   "bytes": 82548385,
+   "sha256": "84a5ad58635e4bf77945489e43410e7ad0d51e873119e8f72977deaf0b44d033"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-16.jsonl.gz": {
+   "bytes": 81947138,
+   "sha256": "9f1a5e9d0bdffc17c04063e01575d4c6212236d42730724235ade7277f87a61a"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-17.jsonl.gz": {
+   "bytes": 81038479,
+   "sha256": "c796466731b12b9b996a60d1484ad3727a55e69d747f799a9514885a5a5a316c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-18.jsonl.gz": {
+   "bytes": 80496066,
+   "sha256": "f2c1b02dc3430674c20d136c0922f16f1f62713d25e1c23fad715575d598f642"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-19.jsonl.gz": {
+   "bytes": 80243337,
+   "sha256": "49b38a38feb24dd307afa966d2e3e12771a970ac476f99390d229c746acde0bc"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-20.jsonl.gz": {
+   "bytes": 80003557,
+   "sha256": "27aad70c717b63b61e24962e761166596ae6235a954b44a83cff15bce8956fd2"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-21.jsonl.gz": {
+   "bytes": 79751834,
+   "sha256": "2013576221c900a6c029f49aa705de0a1f4abd77da2483ee66a71febc2e83ea2"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-22.jsonl.gz": {
+   "bytes": 76766869,
+   "sha256": "ba39fcd25da55b97266537c0867e0fbcae7723461c26a319caf298c96fddf910"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-23.jsonl.gz": {
+   "bytes": 75810312,
+   "sha256": "6f8f5f46dc29d2ee7338adcbda293fb41b1b2d3a11f96f88dcb9c32955807b53"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-24.jsonl.gz": {
+   "bytes": 76272005,
+   "sha256": "10d6470537a4ef421187103ad9aba191d25bd660249e5043b497ff6b26ef9cfa"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-25.jsonl.gz": {
+   "bytes": 77082664,
+   "sha256": "3054907619679f4c34e04412aef986339006f37337dce74d925e483ad6fa697c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-26.jsonl.gz": {
+   "bytes": 78228256,
+   "sha256": "696338984f800e1e9148a5612a69e0af54a5eee4ce06a656f292bfe2241592dc"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-27.jsonl.gz": {
+   "bytes": 76445022,
+   "sha256": "dda592152098544ccb18b1c0019c226e7055aac64e0c791a8b4e8c28b4e8a52c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-28.jsonl.gz": {
+   "bytes": 76434972,
+   "sha256": "ea293c31bd1cadd19ba139118489fb2f1d2647b08a018d0ec5165484752211ba"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-29.jsonl.gz": {
+   "bytes": 74697707,
+   "sha256": "a8d5f82ffe35c38f27732cb8e5c1f8caf1a562014eae5d0016b05e4940abc6bf"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-30.jsonl.gz": {
+   "bytes": 71839143,
+   "sha256": "bc3643d2902b108292d9e8ca7f00ddd22188d0b8208eec19e8f7567c1d2e964b"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-31.jsonl.gz": {
+   "bytes": 73437320,
+   "sha256": "c360361103c386d212346878df2a465441f5ab5ef623cb89c5bcde9c75176fa9"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-32.jsonl.gz": {
+   "bytes": 73322325,
+   "sha256": "8fdffb9a71f7c1e6d6aa2032a707b526135984b01f7d166f6e13974e43837229"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-33.jsonl.gz": {
+   "bytes": 70699147,
+   "sha256": "7771d3925fb18c1c55d499acb2bada6e6ec82934b36b3a225599b0920bead606"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-34.jsonl.gz": {
+   "bytes": 74843362,
+   "sha256": "1c5227a566196f6858a46e2282d9b5fcdd66c064d2d4f9af90b3289b8a4d7c0c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-35.jsonl.gz": {
+   "bytes": 71914591,
+   "sha256": "fb0d900dc71808fa4acbbb2edd2417089339e1ce34edbf69a5421c2d7612f7a7"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-36.jsonl.gz": {
+   "bytes": 73255731,
+   "sha256": "f90674624bcf503d6f69eb198e23bf6f0530a7091f983f643a33ffafb388c62e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-37.jsonl.gz": {
+   "bytes": 74956992,
+   "sha256": "8dc5e0500c77c1598a5610ebc36ebb49e584d14caab78095eb9800d55480d3e7"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-38.jsonl.gz": {
+   "bytes": 70506538,
+   "sha256": "b520dfdd89983e0453ebe7d837db360ab5b6dcf0e4b9851abac9806026fa900a"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-39.jsonl.gz": {
+   "bytes": 73824158,
+   "sha256": "c50986a3da85a39d6af0aa5a5fbdff6acf103a1529ec2601977ac0637e8ca856"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-40.jsonl.gz": {
+   "bytes": 72684614,
+   "sha256": "4b5e2dcbedb089c280351984b6e219167207a81ac4ee25fa2375d0102432ae65"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-41.jsonl.gz": {
+   "bytes": 74674474,
+   "sha256": "b834a67c8686dfc7d0d105892459279402de7fe3db9de06231baf141bdc5476a"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-42.jsonl.gz": {
+   "bytes": 74166535,
+   "sha256": "65215395de63a8c82b6e47d4d0cd1e54540cf860078085271f136eee85102072"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-43.jsonl.gz": {
+   "bytes": 72571698,
+   "sha256": "46d1ed7537ac2432ca9f28e2ac4cf9c84e54de5882ae1667fd6f1505af80222e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-44.jsonl.gz": {
+   "bytes": 72937865,
+   "sha256": "eaa86e52edee34ad3a56c79f6a600f021d6ed69b654c1a1a44ee8600a7ac4343"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-45.jsonl.gz": {
+   "bytes": 74948873,
+   "sha256": "c1307acccebdacc56561807e60e145fad6ff652b9b3bbdba6b1d30e61bdd7c97"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-46.jsonl.gz": {
+   "bytes": 75950579,
+   "sha256": "fa98836315afeba18e286290e729abad8ee78c23af7288529c846e1cdb82fb6b"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-47.jsonl.gz": {
+   "bytes": 72978719,
+   "sha256": "83b86f15f560d9dd7c9b83385b624228735403a372c5400a5a91b04c69f7295c"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-48.jsonl.gz": {
+   "bytes": 73930541,
+   "sha256": "d093bd06d07e495cbee56cd97288742a55eb9730059c0b165e14d75f1c91d775"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-49.jsonl.gz": {
+   "bytes": 74004419,
+   "sha256": "e075ce23fcebaa15c8ca4946e71b07fc27470672f1cd1d3bd1dd4b0e5d17fc11"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-50.jsonl.gz": {
+   "bytes": 70736448,
+   "sha256": "526164b6eff6477fc572e5c85e772e5065f323d71abb79e2d13a2275c4ff48d4"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-51.jsonl.gz": {
+   "bytes": 73415840,
+   "sha256": "d391faeacca55490a379e43a950b0de2cb148a0b2b32a7e29d76cb2b82b36973"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-52.jsonl.gz": {
+   "bytes": 73776910,
+   "sha256": "bc3e022fcf78f03ba5753547827c9963248cb6c4ede235230f4fd5098dcdc1cf"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-53.jsonl.gz": {
+   "bytes": 72091328,
+   "sha256": "3678ed57b8839e90142ea66d1ab02b07f7e2bf6a264f6eccb2844593f6b76f2e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-54.jsonl.gz": {
+   "bytes": 72782654,
+   "sha256": "49940fda3b789438a5d0be44c97ac3a49e84340c04a6b9d6a63862c6ed8b7f20"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-55.jsonl.gz": {
+   "bytes": 70569978,
+   "sha256": "17d9e309b2ccae8a992e11b06c6f2acf34f51d52089d18f4375afe012fb4c1dc"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-56.jsonl.gz": {
+   "bytes": 71740868,
+   "sha256": "b76fcbdf092b48b06564112a66feafe7a7463550c142a74eca44e032ebca745e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-57.jsonl.gz": {
+   "bytes": 72217620,
+   "sha256": "f8f51cf11dc8d4527d5128d0ed566ce0d7eeccb601342b232ee81f1e738abab9"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-58.jsonl.gz": {
+   "bytes": 71862927,
+   "sha256": "acbeb217eb03a3f290aef68a734bc664e0471bfd9a9f941b52cb3150112463ff"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-59.jsonl.gz": {
+   "bytes": 71495670,
+   "sha256": "f5a0c6dc462ef6b533dff24277dd6b33a4096c3e965e14a55f252ff3fe3ae4e2"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-60.jsonl.gz": {
+   "bytes": 69897224,
+   "sha256": "97f724273e162cc7832936a5d5d215b63e653e09850c689acd2888e27a13bd5e"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-61.jsonl.gz": {
+   "bytes": 70170718,
+   "sha256": "2b7a06eab2d5b7e85752032d08979e107164bdafd1a7e4a6f27969c4e6f63e80"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-62.jsonl.gz": {
+   "bytes": 69279270,
+   "sha256": "785e1bcb1499b5018fc8bedb69deac2ccb78be3950196b4c9ea28a1b6c540176"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-63.jsonl.gz": {
+   "bytes": 68754531,
+   "sha256": "5f33445c93d384363d583356727e76ae60a74349806f98ebab41ed27382c3f92"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-64.jsonl.gz": {
+   "bytes": 65487314,
+   "sha256": "bbc4235e201879afccc626a2288b1896b84fee6c5fe51675f89aaec1004340fe"
+  },
+  "miracl-corpus/miracl-corpus-v1.0-en/docs-65.jsonl.gz": {
+   "bytes": 52897612,
+   "sha256": "d736c2fe0bb93b76142c485b052561f395dcc7cbe6ac9f92d9668f9ce0291b39"
+  }
+ }
+}

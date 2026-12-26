@@ -1,0 +1,40 @@
+{
+  "workload": {
+    "dataset": "miracl/miracl",
+    "language": "en",
+    "split": "dev",
+    "candidate_passages": "judged passages for each question",
+    "publisher_model": "BAAI/bge-small-en-v1.5 publisher ONNX",
+    "student_model": "Droidrive/bge-small-en-v1.5-fast-query",
+    "timing_scope": "raw question through stable ranking",
+    "timing_clock": "wall",
+    "cpu_hosts": 1,
+    "threads": 1,
+    "median_ratio_direction": "publisher median divided by student median",
+    "paired_difference_direction": "student minus publisher"
+  },
+  "latency": {
+    "unit": "ms",
+    "publisher_median": 15.974,
+    "student_median": 8.506,
+    "publisher_p95": 20.032,
+    "student_p95": 10.688,
+    "median_ratio": 1.878,
+    "median_ratio_interval_95_percent": [
+      1.842,
+      1.9
+    ],
+    "questions": 128
+  },
+  "ranking": {
+    "metric": "mean nDCG@10",
+    "questions": 798,
+    "publisher": 0.808552,
+    "student": 0.806657,
+    "paired_difference": -0.001896,
+    "difference_interval_95_percent": [
+      -0.008035,
+      0.004212
+    ]
+  }
+}
