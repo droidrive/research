@@ -1,0 +1,54 @@
+{
+  "teacher": {
+    "repo": "BAAI/bge-base-en-v1.5",
+    "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+    "license": "mit",
+    "files": {
+      "README.md": {
+        "bytes": 94551,
+        "git_blob": "58b129f71f56062384cdc8e704480a73ed38d03f"
+      },
+      "config.json": {
+        "bytes": 777,
+        "git_blob": "09a8200d8a549a3b9dba53b67156ca26810cc720"
+      },
+      "tokenizer_config.json": {
+        "bytes": 366,
+        "git_blob": "37fca74771bc76a8e01178ce3a6055a0995f8093"
+      },
+      "tokenizer.json": {
+        "bytes": 711396,
+        "git_blob": "688882a79f44442ddc1f60d70334a7ff5df0fb47"
+      },
+      "vocab.txt": {
+        "bytes": 231508,
+        "git_blob": "fb140275c155a9c7c5a3b3e0e77a9e839594a938"
+      },
+      "special_tokens_map.json": {
+        "bytes": 125,
+        "git_blob": "a8b3208c2884c4efb86e49300fdd3dc877220cdf"
+      },
+      "1_Pooling/config.json": {
+        "bytes": 190,
+        "git_blob": "da5bfd57e34ca45582e4bdbaa3e6deb9efffa08d"
+      },
+      "sentence_bert_config.json": {
+        "bytes": 52,
+        "git_blob": "ea85692bff64b0d1917833c31ddbca8ab10f5455"
+      },
+      "model.safetensors": {
+        "bytes": 437955512,
+        "git_blob": "c766488f5e160d3128aeaa99bb4ad9083d2ff9e6",
+        "lfs_sha256": "c7c1988aae201f80cf91a5dbbd5866409503b89dcaba877ca6dba7dd0a5167d7"
+      }
+    }
+  },
+  "mldr_train": {
+    "repo": "Shitao/MLDR",
+    "revision": "d67138e705d963e346253a80e59676ddb418810a",
+    "filename": "mldr-v1.0-en/train.jsonl.gz",
+    "bytes": 1255029982,
+    "sha256": "6a025f28e3f03bf0c07b00deceb94b7a269f3dc20ff4027b7eab5ddf7202cee1",
+    "git_blob": "1ebd0449b8974a71366b4142fd958ddb1f1fea9a"
+  }
+}

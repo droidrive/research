@@ -1,0 +1,121 @@
+{
+  "quality_questions": {
+    "value": 640,
+    "unit": "questions"
+  },
+  "methods": {
+    "teacher_fp32": {
+      "mean_ndcg_at_10": {
+        "value": 0.8195725003884915,
+        "unit": "dimensionless"
+      },
+      "ranking_latency": {
+        "median": 90.32038299999999,
+        "p95": 107.154898,
+        "unit": "ms"
+      },
+      "encoding_latency": {
+        "median": 90.22095,
+        "unit": "ms"
+      },
+      "query_package": {
+        "value": 438958588,
+        "unit": "bytes"
+      }
+    },
+    "publisher_onnx": {
+      "mean_ndcg_at_10": {
+        "value": 0.8195725003884915,
+        "unit": "dimensionless"
+      },
+      "ranking_latency": {
+        "median": 53.850995499999996,
+        "p95": 64.727016,
+        "unit": "ms"
+      },
+      "encoding_latency": {
+        "median": 53.7407915,
+        "unit": "ms"
+      },
+      "query_package": {
+        "value": 436814615,
+        "unit": "bytes"
+      }
+    },
+    "qdrant": {
+      "mean_ndcg_at_10": {
+        "value": 0.8189975314377499,
+        "unit": "dimensionless"
+      },
+      "ranking_latency": {
+        "median": 185.7520715,
+        "p95": 211.965749,
+        "unit": "ms"
+      },
+      "encoding_latency": {
+        "median": 185.64547,
+        "unit": "ms"
+      },
+      "query_package": {
+        "value": 218828657,
+        "unit": "bytes"
+      }
+    },
+    "untrained_6": {
+      "mean_ndcg_at_10": {
+        "value": 0.728606322426751,
+        "unit": "dimensionless"
+      },
+      "ranking_latency": {
+        "median": 47.3856435,
+        "p95": 56.07077,
+        "unit": "ms"
+      },
+      "encoding_latency": {
+        "median": 47.271752,
+        "unit": "ms"
+      },
+      "query_package": {
+        "value": 268834595,
+        "unit": "bytes"
+      }
+    },
+    "student_6": {
+      "mean_ndcg_at_10": {
+        "value": 0.8097510454290843,
+        "unit": "dimensionless"
+      },
+      "ranking_latency": {
+        "median": 29.313862999999998,
+        "p95": 35.282201,
+        "unit": "ms"
+      },
+      "encoding_latency": {
+        "median": 29.199843,
+        "unit": "ms"
+      },
+      "query_package": {
+        "value": 266579747,
+        "unit": "bytes"
+      }
+    }
+  },
+  "trained_vs_publisher": {
+    "ndcg_difference": {
+      "value": -0.0098214549594071,
+      "interval_95": [
+        -0.017853592103384792,
+        -0.002140968888717383
+      ],
+      "unit": "dimensionless"
+    },
+    "ranking_latency_ratio_publisher_over_trained": {
+      "value": 1.837048754031497,
+      "interval_95": [
+        1.7733142520041638,
+        1.8534136686519238
+      ],
+      "unit": "ratio"
+    }
+  }
+}

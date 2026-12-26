@@ -1,0 +1,14 @@
+# example.py
+numpy==2.4.6
+onnxruntime==1.19.2
+transformers==4.45.2
+tokenizers==0.20.3
+huggingface-hub==0.36.2
+
+# The scripts in src/ ran with these versions. Install each list in its own environment.
+# Training (train.py stops on any other version of these):
+#   torch==2.4.1 transformers==4.45.2 huggingface-hub==0.36.2 onnx==1.16.2
+#   onnxruntime==1.19.2 safetensors==0.4.5 numpy==1.26.4
+# Scoring (CPU):
+#   torch==2.4.1 (CPU build) transformers==4.45.2 tokenizers==0.20.3 safetensors==0.7.0
+#   onnxruntime==1.19.2 numpy==2.4.6
