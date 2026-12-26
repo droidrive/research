@@ -1,0 +1,76 @@
+{
+  "context": {
+    "question_set": "Held-out English questions from MIRACL train",
+    "quality_questions": 910,
+    "article_pool": "Union of articles with a positive passage judgment for at least one held-out question",
+    "articles": 1988,
+    "timing": {
+      "host": "One Linux x86-64 AVX2 CPU host, one thread per runtime",
+      "questions": 64,
+      "selection": "First held-out questions in ID hash order",
+      "passes": 5,
+      "scope": "Wall time from one raw question to the full ranking"
+    },
+    "median_speed_ratio": "publisher_avx2 median wall time divided by four_layers median wall time",
+    "mean_quality_change": "four_layers mean binary nDCG@10 minus publisher_avx2 mean binary nDCG@10",
+    "interval_95": "Paired question bootstrap, with all timed repeats of a sampled question kept together"
+  },
+  "measurements": {
+    "Median wall time": {
+      "publisher_avx2": {
+        "value": 6.183,
+        "unit": "ms"
+      },
+      "four_layers": {
+        "value": 4.554,
+        "unit": "ms"
+      }
+    },
+    "95th percentile": {
+      "publisher_avx2": {
+        "value": 8.405,
+        "unit": "ms"
+      },
+      "four_layers": {
+        "value": 6.227,
+        "unit": "ms"
+      }
+    },
+    "Mean binary nDCG@10 on 910 questions": {
+      "publisher_avx2": {
+        "value": 0.91681,
+        "unit": "score"
+      },
+      "four_layers": {
+        "value": 0.913492,
+        "unit": "score"
+      }
+    },
+    "Query package including common benchmark code": {
+      "publisher_avx2": {
+        "value": 23848711,
+        "unit": "bytes"
+      },
+      "four_layers": {
+        "value": 20025551,
+        "unit": "bytes"
+      }
+    }
+  },
+  "median_speed_ratio": {
+    "value": 1.358,
+    "interval_95": [
+      1.317,
+      1.376
+    ],
+    "unit": "ratio"
+  },
+  "mean_quality_change": {
+    "value": -0.003318,
+    "interval_95": [
+      -0.007245,
+      0.000583
+    ],
+    "unit": "nDCG@10"
+  }
+}
