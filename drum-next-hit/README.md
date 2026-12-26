@@ -1,5 +1,7 @@
 # Next hit: predicting when a drummer's next hit will come, before it comes
 
+[Model on Hugging Face](https://huggingface.co/Droidrive/drum-next-hit).
+
 We are building the timing part of an AI that plays music together with a person. Say a human plays the drums and the machine should play a note together with each of the drummer's hits. If the machine waits until it hears a hit and then plays, it is always late, by however long it takes to notice the hit and produce a sound. To play *with* the drummer, it has to know when the next hit will come, before it comes. This repository is that one piece: a small model that reads the drum hits played so far (as MIDI notes with their times) and predicts the time of the next hit, with a range around it.
 
 ## What happened
@@ -116,4 +118,4 @@ The sha256 of the two hit lists are recorded in `out/FREEZE.json` (build drummer
 
 ## Credits and license
 
-The data is Google Magenta's Groove MIDI Dataset (Jon Gillick, Adam Roberts, Jesse Engel, Douglas Eck and David Bamman, "Learning to Groove with Inverse Sequence Transformations", ICML 2019), made available by Google LLC under CC BY 4.0. The model weights were trained on it. See `RIGHTS.md`. Our code is under the MIT License (the `LICENSE` file at the top of this repository).
+The data is Google Magenta's Groove MIDI Dataset (Jon Gillick, Adam Roberts, Jesse Engel, Douglas Eck and David Bamman, "Learning to Groove with Inverse Sequence Transformations", ICML 2019), made available by Google LLC under CC BY 4.0. The model weights were trained on it. See `RIGHTS.md`. Our code and the model weights are under the MIT License (the `LICENSE` file at the top of this repository).

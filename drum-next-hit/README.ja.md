@@ -1,5 +1,7 @@
 # Next hit: ドラマーの次の打鍵がいつ来るかを、来る前に予測する
 
+[Hugging Face のモデル](https://huggingface.co/Droidrive/drum-next-hit)。
+
 人と一緒に演奏する AI の、タイミングを受け持つ部分を作っています。たとえば、人がドラムを叩いて、機械がその 1 打ごとに音をぴったり重ねたいとします。機械がドラムの音を聞いてから鳴らすと、音に気づいて音を出すまでの分だけ、必ず遅れます。人と「一緒に」鳴らすには、次の打鍵がいつ来るかを、来る前に知っている必要があります。このリポジトリはその 1 つの部品です。それまでに叩かれた打鍵(時刻つきの MIDI の音)を読んで、次の打鍵の時刻と、その前後の幅を予測する小さなモデルです。
 
 ## 何が起きたか
@@ -116,4 +118,4 @@ python3 -B src/gate.py apply --gate out/GATE.json --events vault/sealed/events_t
 
 ## 出典とライセンス
 
-資料は Google Magenta の Groove MIDI Dataset(Jon Gillick、Adam Roberts、Jesse Engel、Douglas Eck、David Bamman、"Learning to Groove with Inverse Sequence Transformations"、ICML 2019)で、Google LLC が CC BY 4.0 で公開しています。モデルの重みはこの資料で学習しました。`RIGHTS.md` を参照してください。私たちのコードのライセンスは MIT License です(このリポジトリの最上位にある `LICENSE` のファイル)。
+資料は Google Magenta の Groove MIDI Dataset(Jon Gillick、Adam Roberts、Jesse Engel、Douglas Eck、David Bamman、"Learning to Groove with Inverse Sequence Transformations"、ICML 2019)で、Google LLC が CC BY 4.0 で公開しています。モデルの重みはこの資料で学習しました。`RIGHTS.md` を参照してください。私たちのコードとモデルの重みのライセンスは MIT License です(このリポジトリの最上位にある `LICENSE` のファイル)。
